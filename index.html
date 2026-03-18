@@ -1,0 +1,1471 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>NYC 2026 · Exclusive Edition</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@200;400;600;800;900&display=swap" rel="stylesheet">
+    <style>
+:root{--gold-solid:#c9a84c;--gold-bright:#f0c94a;--gold-dark:#b38728;--gold-60:rgba(201,168,76,0.6);--gold-50:rgba(201,168,76,0.5);--gold-35:rgba(201,168,76,0.35);--gold-25:rgba(201,168,76,0.25);--gold-12:rgba(201,168,76,0.12);--gold-10:rgba(201,168,76,0.1);--green:#5cc470;--green-dark:#1a7a2a;--green-light:#7de889;--green-mid:#4ab85a;--red:#e05555;--glass3:rgba(255,255,255,0.03);--gold:linear-gradient(135deg,#bf953f 0%,#fcf6ba 45%,#b38728 70%,#fbf5b7 100%);--silver:linear-gradient(135deg,#7f7f7f 0%,#e0e0e0 45%,#b0b0b0 70%,#ffffff 100%);--bg:#050505;--glass:rgba(255,255,255,0.025);--glass2:rgba(255,255,255,0.04);--border-gold:rgba(191,149,63,0.35);--border-silver:rgba(224,224,224,0.12);--text-gold:#c9a84c;--text-dim:#888;}*{margin:0;padding:0;box-sizing:border-box;-webkit-font-smoothing:antialiased;-webkit-tap-highlight-color:transparent;user-select:none;}body{background:var(--bg);font-family:'Inter',sans-serif;color:#fdfdfd;padding:0;overflow-x:hidden;}.main-header{padding:18px 0 24px;border-bottom:1px solid rgba(255,255,255,0.08);margin-bottom:24px;text-align:center;display:flex;flex-direction:column;align-items:center;width:100%;}.tagline{font-size:7.5px;font-weight:800;letter-spacing:.9em;text-transform:uppercase;background:var(--gold);-webkit-background-clip:text;-webkit-text-fill-color:transparent;margin-bottom:28px;display:block;}.city-name{font-size:66px;font-weight:900;line-height:1.1;letter-spacing:-2px;margin-bottom:0px;color:#fdfdfd;}.city-name span{background:var(--gold);-webkit-background-clip:text;-webkit-text-fill-color:transparent;display:inline-block;padding-bottom:12px;}.gold-rule{height:1px;background:linear-gradient(90deg,var(--gold-dark),rgba(179,135,40,0.1));margin:22px 0 26px;}.meta-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;text-align:center;}.meta-box{border:1px solid var(--border-gold);padding:14px 12px;border-radius:6px;background:var(--glass);}.meta-label{font-size:6px;text-transform:uppercase;letter-spacing:2px;color:var(--text-gold);margin-bottom:5px;}.meta-val{font-size:11px;font-weight:700;}.meta-sub{font-size:9px;font-weight:600;color:var(--text-gold);margin-top:2px;}.transport-master{background:rgba(179,135,40,0.07);padding:14px 16px;border-radius:6px;text-align:center;margin:18px 0 0;border-left:2px solid var(--text-gold);}.transport-master b{color:var(--text-gold);font-size:8.5px;letter-spacing:.08em;text-transform:uppercase;}.transport-master p{font-size:10px;color:#999;margin-top:5px;line-height:1.55;}.day-section{margin-bottom:72px;}.day-title-row{display:flex;align-items:center;gap:18px;margin-bottom:32px;border-bottom:1px solid var(--border-silver);padding-bottom:14px;overflow:visible;}.day-num{font-size:50px;font-weight:900;background:var(--silver);-webkit-background-clip:text;-webkit-text-fill-color:transparent;opacity:.55;line-height:1.15;letter-spacing:0px;padding:4px 8px 4px 0;min-width:70px;flex-shrink:0;opacity:.85;}.day-info{flex:1;min-width:0;display:flex;flex-direction:column;justify-content:center;gap:6px;}.day-label{font-size:14px;font-weight:700;color:#fff;line-height:1.1;display:block;}.day-date{font-size:8px;text-transform:uppercase;letter-spacing:.2em;color:var(--text-gold);display:block;}.event{margin-bottom:28px;position:relative;padding-left:22px;cursor:pointer;}.event::before{content:'';position:absolute;left:0;top:6px;bottom:0;width:1.5px;background:linear-gradient(to bottom,var(--gold-solid) 0%,rgba(201,168,76,0.08) 100%);}.event::after{content:'';position:absolute;left:-3px;top:4px;width:7px;height:7px;border-radius:50%;background:var(--gold-solid);opacity:.7;}.time-tag{display:inline-flex;align-items:center;font-size:10px;font-weight:800;color:#050505;background:linear-gradient(135deg,var(--gold-solid),#e8c96a);padding:3px 10px;border-radius:20px;margin-bottom:10px;letter-spacing:.06em;}.card{background:var(--glass);border:1px solid var(--border-silver);padding:20px;border-radius:10px;}.card-h{font-size:14px;font-weight:700;color:#fff;margin-bottom:8px;line-height:1.3;display:flex;align-items:baseline;gap:3px;}.card-b{font-size:11px;color:#aaa;line-height:1.65;margin-bottom:10px;}.card-tag{display:inline-block;font-size:6.5px;font-weight:800;letter-spacing:.2em;text-transform:uppercase;padding:2px 8px;border-radius:3px;margin-bottom:10px;background:var(--gold-12);color:var(--text-gold);border:1px solid var(--gold-25);}.card-f{border-top:1px solid rgba(255,255,255,0.06);padding-top:12px;margin-top:12px;display:flex;flex-direction:column;gap:7px;}.f-item{font-size:9.5px;display:flex;align-items:flex-start;gap:10px;}.f-dot{color:var(--text-gold);font-weight:900;flex-shrink:0;width:10px;}.f-text{color:#777;line-height:1.4;}.f-tip{color:var(--green);font-weight:600;line-height:1.4;}.extra-section{background:#0e0e0e;padding:40px 22px;border-radius:14px;margin-top:50px;border:1px dashed rgba(191,149,63,0.3);}.extra-h{font-size:9px;letter-spacing:.5em;text-transform:uppercase;text-align:center;color:var(--text-gold);margin-bottom:28px;font-weight:900;}.v-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;}.v-card{border:1px solid rgba(255,255,255,0.06);padding:16px;border-radius:8px;background:var(--glass);}.v-tag{font-size:6.5px;color:var(--text-gold);font-weight:800;text-transform:uppercase;margin-bottom:6px;display:block;letter-spacing:.18em;}.v-name{font-size:12px;font-weight:700;color:#fff;margin-bottom:5px;}.v-desc{font-size:9px;color:#666;line-height:1.5;}html,body{height:100%;overflow:hidden;}.slider-wrapper{position:fixed;top:0;left:0;right:0;bottom:0;overflow:hidden;touch-action:pan-y;}.slider-track{display:flex;height:100%;width:1100vw;transition:none;will-change:transform;}.slide{flex:0 0 100vw;width:100vw;height:100%;overflow:hidden;position:relative;opacity:1;}.slide-inner{height:100%;overflow-y:auto;overflow-x:hidden;touch-action:pan-y;padding:28px 0 80px;max-width:560px;margin:0 auto;-webkit-overflow-scrolling:touch;scrollbar-width:none;}.slide-inner::-webkit-scrollbar{display:none;}.slide .day-section{margin-bottom:40px;}.slide .main-header{padding-top:28px;}#slide-0 .slide-inner{overflow-y:auto;display:flex;flex-direction:column;justify-content:flex-start;align-items:center;padding:28px 18px 80px;}.nav-bar{position:fixed;bottom:0;left:0;right:0;height:64px;background:linear-gradient(180deg,#0a0800 0%,#120e00 100%);backdrop-filter:blur(12px);border-top:1px solid var(--gold-35);display:flex;align-items:center;justify-content:space-between;padding:0 16px;z-index:100;}.nav-arrow,.nav-jump{width:40px;height:40px;border-radius:50%;border:1px solid rgba(201,168,76,0.7);background:rgba(201,168,76,0.07);color:var(--gold-bright);cursor:pointer;display:flex;align-items:center;justify-content:center;flex-shrink:0;padding:0;margin:0;-webkit-tap-highlight-color:transparent;}.nav-arrow{font-size:16px;line-height:40px;text-align:center;vertical-align:middle;transition:all .2s;}.nav-arrow.disabled{opacity:.2;pointer-events:none;}.nav-center{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;}.nav-dots{display:flex;gap:6px;align-items:center;justify-content:center;}.dot{width:6px;height:6px;border-radius:50%;background:rgba(255,255,255,0.2);cursor:pointer;transition:all .25s;-webkit-tap-highlight-color:transparent;}.dot.active{background:var(--gold-solid);width:18px;border-radius:3px;}.nav-label{font-size:8px;font-weight:700;letter-spacing:.18em;color:var(--gold-solid);text-transform:uppercase;text-align:center;margin-top:3px;}.done-row{margin-top:12px;display:flex;align-items:center;justify-content:space-between;gap:8px;}.event.completed .done-row{position:relative;z-index:10;pointer-events:all;opacity:1;filter:none;}.event.completed #slide-9 .slide-inner{overflow:hidden;display:flex;align-items:center;justify-content:center;padding:0 18px 52px;}#slide-9 .extra-section{margin-top:0;width:100%;}.arrow-icon{display:block;width:7px;height:7px;border-top:1.5px solid var(--gold-solid);border-right:1.5px solid var(--gold-solid);flex-shrink:0;}.arrow-left{transform:rotate(-135deg) translate(-1px,1px);}.arrow-right{transform:rotate(45deg) translate(-1px,1px);}.day-silver-bar{width:100%;height:2px;border-radius:2px;background:linear-gradient(90deg,transparent 0%,#666 15%,#e8e8e8 40%,#fff 55%,#b0b0b0 75%,#555 88%,transparent 100%);margin:5px 0 5px;display:block;}.day-check{display:none;color:var(--green);font-size:14px;font-weight:900;margin-left:2px;vertical-align:1px;}.day-check.visible{display:inline;}.day-silver-bar.day-done{background:linear-gradient(90deg,transparent 0%,var(--green-dark) 15%,var(--green) 40%,var(--green-light) 55%,var(--green-mid) 75%,#1a5c28 88%,transparent 100%);}.day-clima{display:flex;align-items:center;gap:5px;margin-top:2px;}.clima-icon{font-size:11px;}.clima-temp{font-size:9px;font-weight:800;color:rgba(255,255,255,.7);letter-spacing:.02em;}.clima-desc{font-size:8px;color:rgba(255,255,255,.4);letter-spacing:.04em;}.day-progress{font-size:7.5px;font-weight:700;letter-spacing:.12em;color:rgba(201,168,76,.5);text-transform:uppercase;margin-top:2px;display:block;transition:color .3s;}.day-progress.all-done{color:var(--green);}.day-num.day-num-done{background:linear-gradient(135deg,var(--green-dark) 0%,var(--green) 45%,var(--green-light) 70%,var(--green-mid) 100%);-webkit-background-clip:text;-webkit-text-fill-color:transparent;opacity:1;}.f-next{color:var(--gold-solid);font-weight:700;line-height:1.4;}.f-item:has(.f-next) .f-dot{color:var(--gold-solid);}.cover-progress{margin-top:18px;padding:12px 16px;border:1px solid var(--border-gold);border-radius:6px;background:var(--glass);}.cover-progress-label{font-size:7px;font-weight:800;letter-spacing:.2em;text-transform:uppercase;color:var(--text-gold);margin-bottom:8px;display:block;}.cover-progress-bar-wrap{background:rgba(255,255,255,.06);border-radius:4px;height:4px;overflow:hidden;}.cover-progress-bar{height:100%;border-radius:4px;background:linear-gradient(90deg,var(--gold-dark),#e8c96a);transition:width .4s ease;width:0%;}.cover-progress-text{font-size:9px;font-weight:700;color:rgba(255,255,255,.5);margin-top:6px;display:block;text-align:right;}#slide-9 .v-card{text-align:center;}#slide-9 .extra-h{text-align:center;}.nav-jump{font-size:15px;transition:border-color .2s,background .2s;}.nav-arrow:active,.nav-jump:active{background:rgba(201,168,76,0.15);}.day-label.day-label-done{background:linear-gradient(135deg,var(--green-dark) 0%,var(--green) 45%,var(--green-light) 70%,var(--green-mid) 100%);-webkit-background-clip:text;-webkit-text-fill-color:transparent;}.map-link{display:inline-flex;align-items:center;margin-left:3px;color:var(--gold-60);text-decoration:none;vertical-align:-1px;transition:color .2s;}.map-link:active{color:var(--gold-bright);}.map-link svg{display:block;}.countdown-wrap{display:flex;flex-direction:column;align-items:center;gap:0;margin:16px 0 4px;justify-content:center;overflow:hidden;}.countdown-label{font-size:8px;font-weight:800;letter-spacing:.2em;color:var(--gold-60);}.countdown-num{font-size:36px;font-weight:900;background:linear-gradient(135deg,#bf953f,#fcf6ba,var(--gold-dark));-webkit-background-clip:text;-webkit-text-fill-color:transparent;line-height:1;text-align:center;display:inline-block;font-variant-numeric:tabular-nums;}.rating-btns{display:flex;gap:7px;align-items:center;margin-right:auto;}.rating-btn{width:34px;height:34px;border-radius:50%;border:1px solid var(--gold-35);background:transparent;display:flex;align-items:center;justify-content:center;cursor:pointer;flex-shrink:0;padding:0;line-height:1;-webkit-tap-highlight-color:transparent;transition:border-color .2s,background .2s,color .2s;color:var(--gold-60);}.rating-btn svg{display:block;}.rating-btn.liked{border-color:var(--green);background:rgba(92,196,112,0.12);color:var(--green);}.rating-btn.disliked{border-color:var(--red);background:rgba(224,85,85,0.12);color:var(--red);}.event.completed .card{pointer-events:none;}.event.completed .time-tag{filter:blur(1.5px);opacity:0.25;transition:filter .3s,opacity .3s;}.summary-wrap{padding:20px 16px 80px;}.summary-title-main{font-size:22px;font-weight:900;letter-spacing:.08em;background:linear-gradient(135deg,#bf953f,#fcf6ba,var(--gold-dark));-webkit-background-clip:text;-webkit-text-fill-color:transparent;margin-bottom:4px;}.summary-subtitle{font-size:9px;letter-spacing:.2em;color:rgba(255,255,255,.4);text-transform:uppercase;margin-bottom:24px;}.summary-day{margin-bottom:20px;}.summary-day-title{font-size:9px;font-weight:800;letter-spacing:.18em;text-transform:uppercase;color:var(--text-gold);margin-bottom:10px;padding-bottom:6px;border-bottom:1px solid rgba(201,168,76,0.2);}.summary-item{display:flex;flex-direction:column;align-items:stretch;margin-bottom:10px;padding:10px 12px;background:var(--glass3);border-radius:10px;border-left:2px solid transparent;}.summary-item-row{display:flex;align-items:center;gap:8px;min-height:32px;}.summary-item.s-liked,.summary-item.s-done{border-left-color:var(--green);}.summary-item.s-disliked{border-left-color:var(--red);}.summary-item.s-noted{border-left-color:var(--gold-60);}.summary-item-icon{font-size:12px;flex-shrink:0;display:flex;align-items:center;align-self:center;}.summary-item-name{font-size:12px;font-weight:700;color:#fff;margin:0;padding:0;transition:color .15s;}.summary-empty{font-size:11px;color:rgba(255,255,255,.25);font-style:italic;text-align:center;padding:20px;}.note-btn{width:34px;height:34px;border-radius:50%;border:1px solid var(--gold-35);background:transparent;display:flex;align-items:center;justify-content:center;cursor:pointer;flex-shrink:0;padding:0;-webkit-tap-highlight-color:transparent;transition:border-color .2s,background .2s;color:var(--gold-50);}.note-btn.has-note{border-color:var(--gold-bright);background:var(--gold-12);color:var(--gold-bright);box-shadow:0 0 0 1px rgba(240,201,74,0.25);}.note-modal-overlay,.gasto-modal-overlay{display:none;position:fixed;inset:0;background:rgba(0,0,0,0.75);align-items:center;justify-content:center;padding:24px;box-sizing:border-box;z-index:9999;}.note-modal-overlay{z-index:9999;}.note-modal-overlay.open,.gasto-modal-overlay.open{display:flex;}.note-modal,.gasto-modal{background:#000000;border:1px solid var(--gold-35);border-radius:14px;padding:20px;width:100%;box-shadow:0 8px 40px rgba(0,0,0,0.8);}.note-modal{max-width:380px;}.note-modal-title,.gasto-modal-title{font-size:11px;font-weight:800;letter-spacing:.18em;color:var(--text-gold);text-transform:uppercase;}.note-modal-title{margin-bottom:12px;}.note-modal-input{width:100%;background:rgba(255,255,255,0.04);border:1px solid var(--gold-25);border-radius:8px;color:rgba(255,255,255,0.9);font-size:13px;font-family:inherit;padding:10px 12px;resize:none;min-height:90px;box-sizing:border-box;outline:none;transition:border-color .2s;}.note-modal-input::placeholder{color:rgba(255,255,255,0.22);}.summary-note-btn{width:28px;height:28px;border-radius:50%;border:1px solid rgba(201,168,76,0.3);background:transparent;flex-shrink:0;display:flex;align-items:center;justify-content:center;cursor:pointer;padding:0;-webkit-tap-highlight-color:transparent;transition:border-color .2s,background .2s;color:var(--gold-50);}.summary-note-btn:active{border-color:var(--gold-bright);background:var(--gold-10);}.skip-btn{width:34px;height:34px;border-radius:50%;border:1px solid rgba(224,85,85,0.3);background:transparent;display:flex;align-items:center;justify-content:center;cursor:pointer;flex-shrink:0;padding:0;-webkit-tap-highlight-color:transparent;transition:border-color .2s,background .2s,color .2s;color:rgba(224,85,85,0.45);}.skip-btn.skipped{border-color:rgba(224,85,85,0.8);background:rgba(224,85,85,0.1);color:var(--red);}.skip-btn:disabled{opacity:1.0;pointer-events:none;cursor:default;}.summary-note-chevron{width:14px;height:14px;display:flex;align-items:center;justify-content:center;transition:transform .25s ease;}.summary-chevron-btn .summary-note-chevron{transition:transform .25s ease;display:flex;align-items:center;justify-content:center;}.summary-chevron-btn.open .summary-note-chevron{transform:rotate(90deg);}.summary-note-body{display:none;margin:8px -12px -10px -12px;padding:10px 12px;border-top:1px solid rgba(200,200,210,0.12);background:var(--glass3);border-radius:0 0 10px 10px;}.summary-note-body.open{display:block;}.wx-live{color:#e8f8ec !important;}.wx-live-dot{display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--green);margin-right:5px;vertical-align:1px;animation:wx-pulse 2s infinite;}@keyframes wx-pulse{0%,100%{opacity:1;}50%{opacity:0.4;}}.wx-cover-block{margin-top:18px;width:100%;max-width:320px;background:var(--glass3);border:1px solid rgba(201,168,76,0.15);border-radius:12px;padding:12px 16px;align-self:center;}.wx-cover-live-badge{display:none;align-items:center;gap:5px;font-size:8px;font-weight:800;letter-spacing:.18em;color:var(--green);text-transform:uppercase;margin-bottom:10px;}.wx-cover-live-badge-dot{width:5px;height:5px;border-radius:50%;background:var(--green);animation:wx-pulse 2s infinite;}#wx-cover-summary{display:block;}.wx-cover-row{display:flex;justify-content:space-between;align-items:center;padding:5px 0;border-bottom:1px solid var(--gold-10);font-size:11px;}.wx-cover-row:last-child{border-bottom:none;}.wx-cover-label{color:rgba(255,255,255,0.45);font-size:10px;}.wx-cover-val{color:rgba(255,255,255,0.85);font-weight:600;}.gasto-btn{width:34px;height:34px;border-radius:50%;border:1px solid rgba(201,168,76,0.3);background:transparent;display:flex;align-items:center;justify-content:center;cursor:pointer;flex-shrink:0;padding:0;-webkit-tap-highlight-color:transparent;transition:border-color .2s,background .2s;font-size:11px;font-weight:800;color:var(--gold-50);font-family:inherit;}.gasto-btn.has-gasto{border-color:rgba(201,168,76,0.8);background:var(--gold-10);color:var(--gold-bright);}.gasto-modal-overlay{z-index:9999;}.gasto-modal{max-width:340px;}.gasto-modal-title{margin-bottom:6px;}.gasto-modal-subtitle{font-size:10px;color:rgba(255,255,255,0.35);margin-bottom:14px;letter-spacing:.04em;}.gasto-input-wrap{display:flex;align-items:center;gap:8px;background:rgba(255,255,255,0.04);border:1px solid var(--gold-25);border-radius:8px;padding:10px 0 10px 12px;transition:border-color .2s;overflow:hidden;}.note-modal-input:focus,.gasto-input-wrap:focus-within{border-color:var(--gold-60);}.gasto-currency{font-size:18px;font-weight:700;color:var(--gold-bright);}.gasto-input{background:transparent;border:none;outline:none;color:rgba(255,255,255,0.9);font-size:22px;font-weight:700;font-family:inherit;width:100%;letter-spacing:.02em;}.gasto-input::placeholder{color:rgba(255,255,255,0.2);}.note-modal-actions,.gasto-modal-actions{display:flex;gap:10px;margin-top:14px;justify-content:flex-end;}.note-modal-cancel,.gasto-modal-cancel{padding:8px 18px;border-radius:20px;border:1px solid rgba(255,255,255,0.15);background:transparent;color:rgba(255,255,255,0.5);font-size:11px;font-weight:700;letter-spacing:.1em;cursor:pointer;-webkit-tap-highlight-color:transparent;}.note-modal-save,.gasto-modal-save{padding:8px 20px;border-radius:20px;border:1px solid var(--gold-60);background:var(--gold-12);color:var(--gold-bright);font-size:11px;font-weight:700;letter-spacing:.1em;cursor:pointer;-webkit-tap-highlight-color:transparent;}.summary-gasto-tag{font-size:10px;font-weight:700;color:var(--gold-bright);background:var(--gold-10);border:1px solid var(--gold-25);border-radius:10px;padding:2px 7px;margin-left:0;letter-spacing:.04em;white-space:nowrap;}.summary-total-row{display:flex;justify-content:space-between;align-items:center;margin-top:20px;padding:12px 16px;background:rgba(201,168,76,0.06);border:1px solid var(--gold-25);border-radius:10px;}.summary-total-label{font-size:10px;font-weight:800;letter-spacing:.15em;text-transform:uppercase;color:rgba(255,255,255,0.5);}.summary-total-val{font-size:16px;font-weight:900;color:var(--gold-bright);letter-spacing:.04em;}.summary-total-mxn{font-size:9px;color:rgba(255,255,255,0.3);margin-top:2px;text-align:right;}.gasto-cur-inline{border:none;background:transparent;border-left:1px solid rgba(255,255,255,0.2);width:60px;margin-left:0;padding:0;text-align:center;justify-content:center;font-size:10px;font-weight:900;letter-spacing:.14em;cursor:pointer;font-family:inherit;white-space:nowrap;-webkit-tap-highlight-color:transparent;flex-shrink:0;align-self:stretch;display:flex;align-items:center;color:var(--gold-bright);-webkit-text-stroke:0.5px rgba(255,255,255,0.6);text-stroke:0.5px rgba(255,255,255,0.6);transition:opacity .18s;}.gasto-cur-inline:active{opacity:0.7;}.summary-item-name:active{color:var(--text-gold) !important;opacity:.8;}.gasto-trash-btn,.note-trash-btn{width:38px;height:38px;border-radius:50%;border:1px solid rgba(224,85,85,0.3);background:transparent;display:flex;align-items:center;justify-content:center;cursor:pointer;padding:0;flex-shrink:0;-webkit-tap-highlight-color:transparent;transition:border-color .2s,background .2s,color .2s;color:rgba(224,85,85,0.5);}.gasto-trash-btn:active,.note-trash-btn:active{border-color:var(--red);background:rgba(224,85,85,0.1);color:var(--red);}
+.summary-chevron-btn{border-color:rgba(201,168,76,0.6)!important;color:var(--gold-bright)!important;}.summary-note-edit-btn{border-color:rgba(201,168,76,0.6)!important;color:var(--gold-bright)!important;}.note-del-btn{width:38px;height:38px;border-radius:50%;border:1px solid rgba(224,85,85,0.3);background:transparent;align-items:center;justify-content:center;cursor:pointer;padding:0;flex-shrink:0;-webkit-tap-highlight-color:transparent;transition:border-color .2s,background .2s,color .2s;color:rgba(224,85,85,0.5);display:none!important;}.note-del-btn.visible{display:flex!important;}.note-del-btn:active{border-color:var(--red);background:rgba(224,85,85,0.1);color:var(--red);}.countdown-ticker{display:flex;align-items:flex-end;justify-content:center;gap:4px;}
+.countdown-unit{display:flex;flex-direction:column;align-items:center;}
+.countdown-unit-label{font-size:7px;font-weight:700;letter-spacing:.12em;color:var(--gold-60);text-transform:uppercase;margin-top:2px;}
+.countdown-sep{font-size:28px;font-weight:900;color:var(--gold-60);line-height:1.2;padding-bottom:14px;}
+
+
+
+/* ── EVENTS: ledger row layout ─────────── */
+.event{
+  display:grid;
+  grid-template-columns:52px 1fr;
+  margin-bottom:0;
+  padding:0;
+  border-bottom:1px solid rgba(255,255,255,0.05);
+  cursor:pointer;
+  position:relative;
+}
+.event::before,.event::after{ display:none; }
+
+/* Left column: dot + vertical time */
+.ev-time-col{
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  padding:14px 0 0;
+  position:relative;
+  background:rgba(255,255,255,0.015);
+  border-right:1px solid rgba(255,255,255,0.06);
+}
+.ev-time-col::after{
+  content:'';
+  position:absolute;
+  left:50%; top:28px; bottom:-1px;
+  width:1px;
+  background:rgba(201,168,76,0.15);
+  transform:translateX(-50%);
+}
+.ev-dot{
+  width:9px; height:9px;
+  border-radius:50%;
+  background:var(--gold-solid);
+  border:2px solid var(--bg);
+  box-shadow:0 0 0 2px var(--gold-solid);
+  flex-shrink:0;
+  z-index:1;
+  margin-bottom:7px;
+}
+
+/* Time — vertical text */
+.time-tag{
+  font-size:10px;
+  font-weight:800;
+  color:var(--text-dim);
+  writing-mode:vertical-rl;
+  text-orientation:mixed;
+  transform:rotate(180deg);
+  letter-spacing:.04em;
+  line-height:1;
+  background:transparent;
+  padding:0;
+  border-radius:0;
+  display:block;
+  -webkit-text-fill-color:initial;
+}
+
+/* Right body wrapper */
+.ev-body{
+  display:flex;
+  flex-direction:column;
+  min-width:0;
+}
+
+/* Card: no bg box, just content */
+.card{
+  padding:12px 10px 8px;
+  background:transparent;
+  border:none;
+  box-shadow:none;
+  border-radius:0;
+}
+.card-h{
+  font-size:14px;
+  font-weight:700;
+  color:#fdfdfd;
+  margin-bottom:6px;
+  line-height:1.3;
+}
+.card-b{
+  font-size:11px;
+  color:#aaa;
+  line-height:1.65;
+  margin-bottom:10px;
+}
+.card-tag{
+  display:inline-block;
+  font-size:6.5px;
+  font-weight:800;
+  letter-spacing:.2em;
+  text-transform:uppercase;
+  padding:2px 8px;
+  border-radius:3px;
+  margin-bottom:10px;
+  background:var(--gold-12);
+  color:var(--text-gold);
+  border:1px solid var(--gold-25);
+}
+.card-f{
+  border-top:1px dashed rgba(255,255,255,0.06);
+  padding:8px 10px 8px;
+  margin:0;
+  display:flex;
+  flex-direction:column;
+  gap:7px;
+}
+.f-item{font-size:9.5px;display:flex;align-items:flex-start;gap:10px;}
+.f-dot{color:var(--text-gold);font-weight:900;flex-shrink:0;width:10px;}
+.f-text{color:#777;line-height:1.4;}
+.f-tip{color:var(--green);font-weight:600;line-height:1.4;}
+.f-next{color:var(--gold-solid);font-weight:700;line-height:1.4;}
+.f-item:has(.f-next) .f-dot{color:var(--gold-solid);}
+
+/* Done row */
+.done-row{
+  margin-top:0;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:8px;
+  padding:6px 14px 10px;
+  border-top:1px dashed rgba(255,255,255,0.04);
+}
+
+/* Completed — inset box-shadow, no bottom border or radius to avoid gaps */
+.event.completed{
+  box-shadow:inset 0 0 0 1.5px var(--green), 0 0 10px rgba(92,196,112,0.10);
+  border-radius:0;
+  border-bottom:none;
+  overflow:hidden;
+}
+.event.completed .ev-time-col{
+  border-right-color:rgba(92,196,112,0.22);
+}
+.event.completed .ev-dot{
+  background:var(--green);
+  box-shadow:0 0 0 2px var(--green);
+}
+.event.completed .card{pointer-events:none;padding-bottom:0;}
+.event.completed .ev-collapsible{}
+.event.completed .card .card-h{filter:none;opacity:1;margin-bottom:0;padding-bottom:10px;}
+.event.completed .time-tag{opacity:0;}
+.event.completed .done-row{border-top:none;padding-top:10px;}
+
+/* Skipped — same inset trick in red */
+.event.skipped{
+  box-shadow:inset 0 0 0 1.5px var(--red), 0 0 10px rgba(224,85,85,0.10);
+  border-radius:0;
+  border-bottom:none;
+  overflow:hidden;
+}
+.event.skipped .ev-dot{
+  background:var(--red);
+  box-shadow:0 0 0 2px var(--red);
+}
+.event.skipped .card .card-b,
+.event.skipped .card .card-tag,
+.event.skipped .card .card-f{opacity:0;max-height:0;overflow:hidden;margin:0;padding:0;}
+.event.skipped .card .card-h{filter:none;opacity:1;color:#fff;}
+.event.skipped .time-tag{opacity:0;}
+.event.skipped .card{padding-bottom:0;}
+.event.skipped .ev-collapsible{}
+.event.skipped .card .card-h{filter:none;opacity:1;color:#fff;margin-bottom:0;padding-bottom:10px;}
+.event.skipped .time-tag{opacity:0;}
+.event.skipped .done-row{border-top:none;padding-top:10px;}
+
+
+
+.time-tag { transition: opacity .36s cubic-bezier(.4,0,.2,1); }
+
+
+/* Single collapsible wrapper — height only, content disappears naturally */
+.ev-collapsible {
+  overflow: hidden;
+  transition: height .34s cubic-bezier(.4,0,.2,1);
+}
+.ev-collapsible * { transition: none !important; }
+
+
+/* ── Neon glow on action buttons ── */
+.rating-btn, .skip-btn, .note-btn, .gasto-btn, .note-del-btn {
+  transition: border-color .15s, background .15s, color .15s, box-shadow .15s !important;
+}
+.rating-btn.liked {
+  border-color: var(--green) !important;
+  box-shadow: 0 0 6px var(--green), 0 0 14px rgba(92,196,112,0.4) !important;
+  color: var(--green) !important;
+}
+.rating-btn.disliked {
+  border-color: var(--red) !important;
+  box-shadow: 0 0 6px var(--red), 0 0 14px rgba(224,85,85,0.4) !important;
+  color: var(--red) !important;
+}
+.skip-btn.skipped {
+  border-color: var(--red) !important;
+  box-shadow: 0 0 6px var(--red), 0 0 14px rgba(224,85,85,0.4) !important;
+  color: var(--red) !important;
+}
+.note-btn.has-note {
+  border-color: #c87800 !important;
+  box-shadow: 0 0 6px #c87800, 0 0 14px rgba(200,120,0,0.45) !important;
+  color: #e89000 !important;
+}
+.gasto-btn.has-gasto {
+  border-color: var(--green) !important;
+  box-shadow: 0 0 6px var(--green), 0 0 14px rgba(92,196,112,0.4) !important;
+  color: var(--green) !important;
+}
+.note-del-btn.visible {
+  border-color: var(--red) !important;
+  box-shadow: 0 0 6px var(--red), 0 0 14px rgba(224,85,85,0.4) !important;
+  color: var(--red) !important;
+}
+
+</style>
+</head>
+<body>
+<svg xmlns="http://www.w3.org/2000/svg" style="display:none" aria-hidden="true">
+  <symbol id="ic-like" viewBox="0 0 24 24" fill="none"><path d="M14 9V5a3 3 0 0 0-3-3l-4 9v11h11.28a2 2 0 0 0 2-1.7l1.38-9a2 2 0 0 0-2-2.3H14z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M7 22H4a2 2 0 0 1-2-2v-7a2 2 0 0 1 2-2h3" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+  <symbol id="ic-dislike" viewBox="0 0 24 24" fill="none"><path d="M10 15v4a3 3 0 0 0 3 3l4-9V2H5.72a2 2 0 0 0-2 1.7l-1.38 9a2 2 0 0 0 2 2.3H10z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M17 2h2.67A2.31 2.31 0 0 1 22 4v7a2.31 2.31 0 0 1-2.33 2H17" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+  <symbol id="ic-check" viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="ic-pencil" viewBox="0 0 24 24" fill="none"><path d="M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M18.5 2.5a2.121 2.121 0 0 1 3 3L12 15l-4 1 1-4 9.5-9.5z" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="ic-trash" viewBox="0 0 24 24" fill="none"><path d="M3 6h18M8 6V4h8v2M19 6l-1 14H6L5 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="ic-chevron-r" viewBox="0 0 24 24" fill="none"><path d="M9 18l6-6-6-6" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+
+  <symbol id="ic-map" viewBox="0 0 24 24" fill="none"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z" stroke="currentColor" stroke-width="2" fill="none"/><circle cx="12" cy="9" r="2.5" stroke="currentColor" stroke-width="2" fill="none"/></symbol>
+  <symbol id="ic-x" viewBox="0 0 24 24" fill="none"><path d="M18 6L6 18M6 6l12 12" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+</svg>
+<div class="slider-wrapper">
+    <div class="slider-track" id="track">
+        <div class="slide" id="slide-0"><div class="slide-inner"><header class="main-header">
+<span class="tagline">Itinerario de Viaje 2026</span>
+<h1 class="city-name">NUEVA<br/><span>YORK</span></h1>
+<div class="gold-rule"></div>
+<div class="meta-grid">
+<div class="meta-box">
+<div class="meta-label">Llegada</div>
+<div class="meta-val">JUE 2 JUL</div>
+<div class="meta-sub">14:05 EDT</div>
+</div>
+<div class="meta-box">
+<div class="meta-label">Salida</div>
+<div class="meta-val">JUE 9 JUL</div>
+<div class="meta-sub">08:01 EDT</div>
+</div>
+<div class="meta-box">
+<div class="meta-label">Lugares</div>
+<div class="meta-val">25 / 32</div>
+<div class="meta-sub">Queens → NYC</div>
+</div>
+</div>
+<div class="transport-master">
+<b>▶ Transporte público completo</b>
+<p>MetroCard 7 días · $34 · AirTrain JFK a Jamaica · $8.50 · OMNY disponible</p>
+</div>
+
+
+<div class="countdown-wrap" id="countdown-wrap">
+    <span class="countdown-label">FALTAN</span>
+    <div class="countdown-ticker" id="countdown-ticker">
+        <div class="countdown-unit"><span class="countdown-num" id="cd-days">--</span><span class="countdown-unit-label">días</span></div>
+        <span class="countdown-sep">:</span>
+        <div class="countdown-unit"><span class="countdown-num" id="cd-hours">--</span><span class="countdown-unit-label">hrs</span></div>
+        <span class="countdown-sep">:</span>
+        <div class="countdown-unit"><span class="countdown-num" id="cd-mins">--</span><span class="countdown-unit-label">min</span></div>
+        <span class="countdown-sep">:</span>
+        <div class="countdown-unit"><span class="countdown-num" id="cd-secs">--</span><span class="countdown-unit-label">seg</span></div>
+    </div>
+    </div>
+<div id="wx-next-update" style="display:none;font-size:9px;color:rgba(255,255,255,0.5);letter-spacing:.04em;text-align:center;margin-bottom:14px;line-height:1.8;"></div>
+<div class="cover-progress" id="cover-progress-wrap">
+    <span class="cover-progress-label">Progreso del viaje</span>
+    <div class="cover-progress-bar-wrap">
+        <div class="cover-progress-bar" id="cover-bar"></div>
+    </div>
+    <span class="cover-progress-text" id="cover-text">0 de 8 días completados</span>
+</div>
+
+<div class="wx-cover-block">
+  <div class="wx-cover-live-badge" id="wx-cover-live">
+    <span class="wx-cover-live-badge-dot"></span>Pronóstico en vivo · NYC
+  </div>
+  <div id="wx-cover-summary"></div>
+</div>
+</header></div></div><div class="slide" id="slide-1"><div class="slide-inner"><section class="day-section" data-day="0">
+<div class="day-title-row">
+<div class="day-num" id="day-num-0">01</div>
+<div class="day-info">
+<span class="day-label">Llegada y Queens Heritage <span class="day-check" id="day-check-0">✓</span></span>
+<span class="day-progress" id="day-progress-0">0 / 9 actividades</span>
+<span class="day-silver-bar"></span>
+<span class="day-date">Jueves 2 Julio</span>
+<span class="day-clima" id="wx-0"><span class="clima-icon">☀️</span><span class="clima-temp">29°C</span><span class="clima-desc">Soleado · Húmedo</span></span>
+</div>
+</div>
+</section></div></div><div class="slide" id="slide-2"><div class="slide-inner"><section class="day-section" data-day="1">
+<div class="day-title-row">
+<div class="day-num" id="day-num-1">02</div>
+<div class="day-info">
+<span class="day-label">MET · Midtown · Times Square <span class="day-check" id="day-check-1">✓</span></span>
+<span class="day-progress" id="day-progress-1">0 / 7 actividades</span>
+<span class="day-silver-bar"></span>
+<span class="day-date">Viernes 3 Julio</span>
+<span class="day-clima" id="wx-1"><span class="clima-icon">☀️</span><span class="clima-temp">30°C</span><span class="clima-desc">Soleado · Caluroso</span></span>
+</div>
+</div>
+</section></div></div><div class="slide" id="slide-3"><div class="slide-inner"><section class="day-section" data-day="2">
+<div class="day-title-row">
+<div class="day-num" id="day-num-2">03</div>
+<div class="day-info">
+<span class="day-label">4 de Julio · Central Park · Fuegos <span class="day-check" id="day-check-2">✓</span></span>
+<span class="day-progress" id="day-progress-2">0 / 6 actividades</span>
+<span class="day-silver-bar"></span>
+<span class="day-date">Sábado 4 Julio</span>
+<span class="day-clima" id="wx-2"><span class="clima-icon">🌤</span><span class="clima-temp">31°C</span><span class="clima-desc">Mayormente soleado</span></span>
+</div>
+</div>
+</section></div></div><div class="slide" id="slide-4"><div class="slide-inner"><section class="day-section" data-day="3">
+<div class="day-title-row">
+<div class="day-num" id="day-num-3">04</div>
+<div class="day-info">
+<span class="day-label">Brooklyn · DUMBO · Roosevelt Island <span class="day-check" id="day-check-3">✓</span></span>
+<span class="day-progress" id="day-progress-3">0 / 8 actividades</span>
+<span class="day-silver-bar"></span>
+<span class="day-date">Domingo 5 Julio</span>
+<span class="day-clima" id="wx-3"><span class="clima-icon">⛅</span><span class="clima-temp">30°C</span><span class="clima-desc">Parcialmente nublado</span></span>
+</div>
+</div>
+</section></div></div><div class="slide" id="slide-5"><div class="slide-inner"><section class="day-section" data-day="4">
+<div class="day-title-row">
+<div class="day-num" id="day-num-4">05</div>
+<div class="day-info">
+<span class="day-label">Frick · 5th Ave · MoMA · Rooftop <span class="day-check" id="day-check-4">✓</span></span>
+<span class="day-progress" id="day-progress-4">0 / 6 actividades</span>
+<span class="day-silver-bar"></span>
+<span class="day-date">Lunes 6 Julio</span>
+<span class="day-clima" id="wx-4"><span class="clima-icon">☀️</span><span class="clima-temp">29°C</span><span class="clima-desc">Soleado · Viento suave</span></span>
+</div>
+</div>
+</section></div></div><div class="slide" id="slide-6"><div class="slide-inner"><section class="day-section" data-day="5">
+<div class="day-title-row">
+<div class="day-num" id="day-num-5">06</div>
+<div class="day-info">
+<span class="day-label">Downtown · 9/11 · Katz's · High Line <span class="day-check" id="day-check-5">✓</span></span>
+<span class="day-progress" id="day-progress-5">0 / 8 actividades</span>
+<span class="day-silver-bar"></span>
+<span class="day-date">Martes 7 Julio</span>
+<span class="day-clima" id="wx-5"><span class="clima-icon">🌦</span><span class="clima-temp">30°C</span><span class="clima-desc">Lluvia posible tarde</span></span>
+</div>
+</div>
+</section></div></div><div class="slide" id="slide-7"><div class="slide-inner"><section class="day-section" data-day="6">
+<div class="day-title-row">
+<div class="day-num" id="day-num-6">07</div>
+<div class="day-info">
+<span class="day-label">Cloisters · NYPL · Cierre <span class="day-check" id="day-check-6">✓</span></span>
+<span class="day-progress" id="day-progress-6">0 / 7 actividades</span>
+<span class="day-silver-bar"></span>
+<span class="day-date">Miércoles 8 Julio</span>
+<span class="day-clima" id="wx-6"><span class="clima-icon">⛅</span><span class="clima-temp">28°C</span><span class="clima-desc">Nublado · Fresco</span></span>
+</div>
+</div>
+</section></div></div><div class="slide" id="slide-8"><div class="slide-inner"><section class="day-section" data-day="7">
+<div class="day-title-row">
+<div class="day-num" id="day-num-7">08</div>
+<div class="day-info">
+<span class="day-label">Regreso a México <span class="day-check" id="day-check-7">✓</span></span>
+<span class="day-progress" id="day-progress-7">0 / 2 actividades</span>
+<span class="day-silver-bar"></span>
+<span class="day-date">Jueves 9 Julio</span>
+<span class="day-clima" id="wx-7"><span class="clima-icon">🌙</span><span class="clima-temp">26°C</span><span class="clima-desc">Madrugada · Despejado</span></span>
+</div>
+</div>
+</section></div></div><div class="slide" id="slide-9"><div class="slide-inner"><div class="extra-section">
+<h2 class="extra-h">Para volver</h2>
+<div class="v-grid"><div class="v-card">
+<span class="v-tag">Museo</span>
+<div class="v-name">Guggenheim</div>
+<div class="v-desc">El edificio espiral de Frank Lloyd Wright es una obra en sí mismo. Para una próxima visita.</div>
+</div><div class="v-card">
+<span class="v-tag">Atracción</span>
+<div class="v-name">The Vessel</div>
+<div class="v-desc">Cerrado temporalmente. Verificar reapertura para julio 2026.</div>
+</div><div class="v-card">
+<span class="v-tag">Comida</span>
+<div class="v-name">Pizzazz</div>
+<div class="v-desc">5.0 estrellas perfectas. Opcional el día 6 si queda hambre.</div>
+</div><div class="v-card">
+<span class="v-tag">Comida</span>
+<div class="v-name">1 Dollar Pizza</div>
+<div class="v-desc">La experiencia NY más auténtica y barata. Opcional día 6.</div>
+</div><div class="v-card">
+<span class="v-tag">Parque</span>
+<div class="v-name">Elmhurst Park</div>
+<div class="v-desc">También cerca del Airbnb. Opcional si surge tiempo libre.</div>
+</div></div>
+</div></div></div>
+    
+<div class="slide" id="slide-10">
+  <div class="slide-inner" style="overflow-y:auto; display:block; padding:0;">
+    <div class="summary-wrap">
+      <div class="summary-title-main">RESUMEN</div>
+      <div class="summary-subtitle">Tu experiencia · NYC 2026</div>
+      <div id="summary-content">
+        <div class="summary-empty">Completa actividades y añade notas o reacciones para ver tu resumen aquí.</div>
+      </div>
+    </div>
+  </div>
+</div>
+</div>
+</div>
+
+
+
+
+
+<nav class="nav-bar">
+    <button class="nav-jump" onclick="goTo(0)" title="Portada"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <path d="M2 7L8 2L14 7V14H10V10H6V14H2V7Z" stroke="#f0c94a" stroke-width="1.5" stroke-linejoin="round" fill="none"/>
+</svg></button>
+    <div style="width:8px"></div><button class="nav-arrow disabled" id="nav-prev"><span class="arrow-icon arrow-left"></span></button>
+    <div class="nav-center">
+    <div class="nav-dots" id="nav-dots"></div>
+    <span class="nav-label" id="nav-label"></span>
+    </div>
+    <button class="nav-arrow" id="nav-next"><span class="arrow-icon arrow-right"></span></button>
+    <div style="width:8px"></div><button class="nav-jump" onclick="goTo(10)" title="Resumen"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <polyline points="4,3 9,8 4,13" stroke="#f0c94a" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <polyline points="9,3 14,8 9,13" stroke="#f0c94a" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+</svg></button>
+</nav>
+<script>const EVENTS = [
+  {id:0,day:0,time:"06:55",title:`Vuelo MEX → JFK · AM 408 Aeromexico`,map:"",desc:`Sale 06:55 CST · Llega 14:05 EDT`,tag:"",f:[]},
+  {id:1,day:0,time:"14:30",title:`Migración y Equipaje · JFK Terminal 4`,map:"https://maps.google.com/?q=JFK+Terminal+4+New+York",desc:`Aterrizas 14:05 · ~25 min desembarcando y caminando a migración · Julio 2026 es verano del Mundial FIFA en USA — JFK estará a tope · Cuenta con 1.5–2 hrs para control de pasaportes y recolección de maletas · Ten paciencia, es normal`,tag:"Trámites JFK",f:[{"dot": "·", "text": "~1.5 hrs  migración + equipaje", "kind": "text"}, {"dot": "→", "text": "Salir de la terminal ~16:00", "kind": "next"}, {"dot": "✓", "text": "Aprovecha para cambiar algo de efectivo si necesitas y comprar una botella de agua", "kind": "tip"}]},
+  {id:2,day:0,time:"16:00",title:`AirTrain JFK → Jamaica Station`,map:"",desc:`~25 min · $8.50 · Toma el AirTrain desde la Terminal 4 hasta Jamaica Station`,tag:"AirTrain",f:[]},
+  {id:3,day:0,time:"16:25",title:`Subway línea E + Bus Q47 → Airbnb`,map:"",desc:`Línea E dirección World Trade Center · bajar en Jackson Heights–Roosevelt Ave (~20 min) · Bus Q47 en Broadway/Roosevelt Av hasta el Airbnb (~20 min) · Total ~40 min`,tag:"Subway E + Bus Q47",f:[]},
+  {id:4,day:0,time:"17:05",title:`Check-in Airbnb · 23-60 94th St, Queens`,map:"https://maps.google.com/?q=23-60+94th+St+Queens+NY",desc:`Descanso, dejar maletas, orientarse en el vecindario`,tag:"",f:[{"dot": "·", "text": "~45 min aquí", "kind": "text"}, {"dot": "→", "text": "Salir ~17:50  Bus Q47 ~45–50 min a Juniper Valley Park", "kind": "next"}]},
+  {id:5,day:0,time:"18:40",title:`Juniper Valley Park`,map:"https://maps.google.com/?q=Juniper+Valley+Park+Queens+NY",desc:`Middle Village, Queens · Primer paseo para estirar las piernas tras el vuelo · Todavía queda más de 2 hrs de luz natural`,tag:"Parque",f:[{"dot": "·", "text": "~45 min aquí", "kind": "text"}, {"dot": "→", "text": "Salir ~19:25  Q38 + Q60 ~25–30 min a Forest Hills  bajar en Queens Blvd/71 Ave", "kind": "next"}]},
+  {id:6,day:0,time:"19:55",title:`Martha's Country Bakery · Café y postre`,map:"https://maps.google.com/?q=Martha%27s+Country+Bakery+Forest+Hills+NY",desc:`70-28 Austin St, Forest Hills · Pastelería muy querida del barrio · Tortas, cheesecakes, café · Pide para llevar y camina al parque`,tag:"Café y postre",f:[{"dot": "·", "text": "~15 min  llegar, pedir y salir", "kind": "text"}, {"dot": "→", "text": "Salir ~20:10  caminar 5 min a Station Square", "kind": "next"}]},
+  {id:7,day:0,time:"20:15",title:`Station Square · Forest Hills Gardens`,map:"https://maps.google.com/?q=Station+Square+Forest+Hills+Gardens+NY",desc:`Plaza Tudor con bancas · Torre de ladrillo rojo del LIRR · Llegas justo al atardecer (~20:24) · Siéntate y come tu postre tranquilo`,tag:"Parque",f:[{"dot": "·", "text": "~20 min sentado en la plaza", "kind": "text"}, {"dot": "→", "text": "Salir ~20:35  paseo por los alrededores de Forest Hills", "kind": "next"}]},
+  {id:8,day:0,time:"20:35",title:`Paseo por Forest Hills Gardens`,map:"https://maps.google.com/?q=Forest+Hills+Gardens+NY",desc:`Calles residenciales Tudor · Ambiente tranquilo y fotogénico · Sin prisa · Primera noche en NYC`,tag:"Paseo",f:[{"dot": "·", "text": "~20 min caminando", "kind": "text"}, {"dot": "→", "text": "Salir ~20:55  Q60  Q38 al Airbnb  ~30 min  llegar ~21:25", "kind": "next"}, {"dot": "✓", "text": "Mañana sale a las 09:30  acuéstate temprano, llevas un día largo encima", "kind": "tip"}]},
+  {id:9,day:1,time:"09:30",title:`Salida del Airbnb`,map:"",desc:`Bus Q47 (~30–35 min) hasta 75 St/Broadway · Metro línea F dirección Coney Island hasta Lexington Av · Caminar 15 min · Total ~55–60 min`,tag:"Bus Q47 + Línea F",f:[{"dot": "→", "text": "Salir a las 09:30  llegar ~10:30 a John's Coffee", "kind": "next"}]},
+  {id:10,day:1,time:"10:30",title:`John's Coffee Shop · Desayuno`,map:"https://maps.google.com/?q=John%27s+Coffee+Shop+NYC",desc:`823 2nd Ave, Midtown · Clásico auténtico de NY · Llegas directo en línea F desde Queens`,tag:"Desayuno",f:[{"dot": "·", "text": "~1 hr 20 min aquí", "kind": "text"}, {"dot": "→", "text": "Salir ~11:50  metro línea 5 hasta 86 St + caminar 15 min al MET", "kind": "next"}]},
+  {id:11,day:1,time:"12:21",title:`Museo Metropolitano de Arte · The MET`,map:"https://maps.google.com/?q=Metropolitan+Museum+of+Art+NYC",desc:`5th Ave &amp; 82nd St · Plan 4–5 hrs · Reservar entrada online · $30 adulto`,tag:"Museo",f:[{"dot": "·", "text": "~4 hrs aquí", "kind": "text"}, {"dot": "→", "text": "Salir ~16:21  Metro línea 4 + Bus M60+ de regreso a Queens", "kind": "next"}]},
+  {id:12,day:1,time:"17:16",title:`Regreso al Airbnb · Descanso y comida`,map:"",desc:`Come algo rápido — McDonald's, deli del barrio o lo que traigas · Dúchate y recarga energías · El MET de 5 hrs lo merece`,tag:"Descanso",f:[{"dot": "·", "text": "~1 hr 45 min de descanso", "kind": "text"}, {"dot": "→", "text": "Salir ~19:01  Bus Q49 + Metro F ~40 min a Rockefeller  llegar ~19:41", "kind": "next"}, {"dot": "✓", "text": "Carga el teléfono  Times Square de noche vale la pena con batería llena", "kind": "tip"}]},
+  {id:13,day:1,time:"19:41",title:`Rockefeller Center`,map:"https://maps.google.com/?q=Rockefeller+Center+NYC",desc:`Midtown · Ver la plaza, el Atlas, la arquitectura Art Déco · A esta hora ya hay buena luz cálida de tarde`,tag:"Atracción",f:[{"dot": "·", "text": "~30 min aquí", "kind": "text"}, {"dot": "→", "text": "Salir ~20:11  caminar 10–15 min a Grand Central", "kind": "next"}]},
+  {id:14,day:1,time:"20:24",title:`Grand Central Terminal`,map:"https://maps.google.com/?q=Grand+Central+Terminal+NYC",desc:`A 5 min a pie de Rockefeller · El techo de constelaciones con luz artificial de noche es espectacular`,tag:"Atracción",f:[{"dot": "·", "text": "~30 min aquí", "kind": "text"}, {"dot": "→", "text": "Salir ~20:54  caminar 10 min a Times Square", "kind": "next"}]},
+  {id:15,day:1,time:"21:04",title:`Times Square · De noche`,map:"https://maps.google.com/?q=Times+Square+NYC",desc:`Víspera del 4 de julio — las pantallas encendidas, el ambiente festivo y la energía nocturna de NYC en su punto máximo`,tag:"Atracción",f:[{"dot": "·", "text": "~45 min  camina y toma fotos cerca de Times Square", "kind": "text"}, {"dot": "→", "text": "Salir ~21:49  Metro N desde 49 St dirección Astoria-Ditmars Blvd  bajar en Astoria Blvd (~20–25 min)  camina 2–5 min  Bus M60+  bajar en 94 St/23 Av  caminar 5 min  llegar ~22:29", "kind": "next"}, {"dot": "✓", "text": "Acostarse temprano  mañana sale a las 08:30", "kind": "tip"}]},
+  {id:16,day:2,time:"08:30",title:`Salida del Airbnb`,map:"",desc:`Bus Q72 hasta Junction Blvd/Roosevelt Av (~15 min) · Metro línea 7 dirección 34 St–Hudson Yards hasta Times Sq–42 St · Metro línea 2 dirección Wakefield hasta 72 St · Caminar 4 min · Total ~35 min`,tag:"Bus Q72 + Línea 7 + Línea 2",f:[{"dot": "→", "text": "Salir a las 08:30  llegar ~09:05 a Levain", "kind": "next"}]},
+  {id:17,day:2,time:"09:05",title:`Levain Bakery`,map:"https://maps.google.com/?q=Levain+Bakery+NYC",desc:`Upper West Side · Las cookies más famosas de NYC · Llegar temprano, habrá fila · Pide para llevar y cómelas en el parque`,tag:"Desayuno",f:[{"dot": "·", "text": "~30 min aquí (incluyendo fila)", "kind": "text"}, {"dot": "→", "text": "Salir ~09:35  caminar 10–15 min al parque", "kind": "next"}]},
+  {id:18,day:2,time:"09:50",title:`Central Park`,map:"https://maps.google.com/?q=Central+Park+NYC",desc:`Mañana del 4 de julio — ambiente festivo único · Come las cookies de Levain en el parque · Explora el lago, el Bethesda Fountain o simplemente relájate en el pasto`,tag:"Parque",f:[{"dot": "·", "text": "~2 hrs 30 min aquí", "kind": "text"}, {"dot": "→", "text": "Salir ~12:20  Metro línea 2 + Bus M60+ de regreso a Queens (~40 min)", "kind": "next"}]},
+  {id:19,day:2,time:"13:03",title:`Regreso al Airbnb · Descanso`,map:"",desc:`Come algo en casa, dúchate y recarga energías para la noche larga · Es el 4 de julio — la ciudad no para hasta la medianoche`,tag:"Descanso",f:[{"dot": "·", "text": "~3 hrs de descanso", "kind": "text"}, {"dot": "→", "text": "Salir ~16:03  Bus Q47 + Metro F ~45 min a Midtown", "kind": "next"}, {"dot": "✓", "text": "Carga el teléfono, lleva una sudadera ligera para la noche", "kind": "tip"}]},
+  {id:20,day:2,time:"16:56",title:`LOS TACOS No.1`,map:"https://maps.google.com/?q=Los+Tacos+No.1+NYC",desc:`Midtown · Cena temprana antes de los fuegos · Come bien — la espera en posición es larga`,tag:"Cena",f:[{"dot": "·", "text": "~1 hr aquí (por si hay mucha fila)", "kind": "text"}, {"dot": "→", "text": "Salir ~17:56  Metro línea B + F a Montgomery St (~36 min)", "kind": "next"}]},
+  {id:21,day:2,time:"18:32",title:`Posición para Fuegos Artificiales · Montgomery St &amp; Madison St`,map:"https://maps.google.com/?q=Montgomery+St+Madison+St+Manhattan+NYC",desc:`Lower East Side · Llegas descansado y con la panza llena · Los fuegos de Macy's son a las 21:00 · Vista al East River · ~3 hrs de espera que pasan rápido con el ambiente festivo`,tag:"Fuegos Macy's  21:00",f:[{"dot": "·", "text": "~3 hrs aquí  espera + fuegos (21:00) + salida", "kind": "text"}, {"dot": "→", "text": "Regreso ~22:30  camina 10 min a East Broadway  Metro F dirección Jamaica–179 St  bajar en Jackson Heights–Roosevelt Ave (~35 min)  camina 2 min  Bus Q47 en Broadway/Roosevelt Av  bajar en 94 St/23 Av (~20 min)  camina 5 min al Airbnb", "kind": "next"}]},
+  {id:22,day:3,time:"08:45",title:`Salida del Airbnb`,map:"",desc:`Camina 5 min a Astoria Blvd/94 St · Bus Q49 dirección Jackson Heights (~20–25 min) · bajar en 74 St/Roosevelt Ave · camina 2 min · Metro línea F dirección Coney Island · bajar en York St (~35–40 min) · camina 10 min · Total ~1 hr 15 min`,tag:"Bus Q49 + Línea F",f:[{"dot": "→", "text": "Salir a las 08:45  llegar ~10:00 a Butler", "kind": "next"}]},
+  {id:23,day:3,time:"10:00",title:`Butler · Desayuno`,map:"https://maps.google.com/?q=Butler+NYC+restaurant",desc:`Brooklyn · Café moderno y tranquilo · O Katz's si quieres algo más icónico (Lower East Side, abre 8am)`,tag:"Desayuno",f:[{"dot": "·", "text": "~1 hr aquí", "kind": "text"}, {"dot": "→", "text": "Salir ~11:00  caminar ~5 min directo a DUMBO", "kind": "next"}]},
+  {id:24,day:3,time:"11:10",title:`DUMBO · Brooklyn Bridge Park`,map:"https://maps.google.com/?q=DUMBO+Brooklyn+Bridge+Park+NYC",desc:`Subway línea A/C a High St · El spot más fotogénico de NYC · Vistas al skyline de Manhattan y al Puente de Brooklyn`,tag:"Barrio + Parque",f:[{"dot": "·", "text": "~45 min aquí", "kind": "text"}, {"dot": "→", "text": "Salir ~11:55  el 7-Eleven está a pie en la zona", "kind": "next"}]},
+  {id:25,day:3,time:"12:00",title:`Snack en 7-Eleven · opcional`,map:"",desc:`Solo si el desayuno fue ligero y ya tienes hambre · Si no, espera a L'industrie`,tag:"Opcional",f:[{"dot": "·", "text": "~15 min  pausa rápida", "kind": "text"}, {"dot": "→", "text": "Salir ~12:15  subway A/C + F a Roosevelt Island (~30 min)", "kind": "next"}]},
+  {id:26,day:3,time:"12:45",title:`Roosevelt Island Tramway`,map:"https://maps.google.com/?q=Roosevelt+Island+Tramway+NYC",desc:`Subway F a Roosevelt Island o toma el tranvía desde 2nd Ave &amp; 60th St · $2.90 MetroCard · Vista aérea del skyline · Pasea la isla ~1 hr`,tag:"Tranvía + Isla",f:[{"dot": "·", "text": "~2 hrs aquí (tranvía ida y vuelta + paseo isla)", "kind": "text"}, {"dot": "→", "text": "Salir ~14:45  subway F  A/C de regreso a DUMBO (~20 min)", "kind": "next"}]},
+  {id:27,day:3,time:"15:15",title:`Fotos Puente de Brooklyn · Desde DUMBO`,map:"https://maps.google.com/?q=Brooklyn+Bridge+Park+DUMBO",desc:`Regresa a Brooklyn para las fotos clásicas del puente desde Water St · La luz de la tarde es perfecta`,tag:"Foto obligada",f:[{"dot": "·", "text": "~1 hr aquí", "kind": "text"}, {"dot": "→", "text": "Salir ~16:15  explorar a pie la zona de DUMBO y Brooklyn Heights", "kind": "next"}]},
+  {id:28,day:3,time:"16:15",title:`Recorrido libre · DUMBO &amp; Brooklyn Heights`,map:"",desc:`Brooklyn Heights Promenade tiene las mejores vistas del skyline de Manhattan · Tiendas independientes en Water St y Front St · Sin prisa`,tag:"Barrio  A pie",f:[{"dot": "·", "text": "~1 hr caminando", "kind": "text"}, {"dot": "→", "text": "Salir ~17:15  Metro F + M a L'industrie (~36 min)", "kind": "next"}]},
+  {id:29,day:3,time:"17:51",title:`L'industrie Pizzeria · Comida`,map:"https://maps.google.com/?q=L%27industrie+Pizzeria+Brooklyn+NYC",desc:`Brooklyn · Una de las mejores pizzas napolitanas de NYC · $10–20 · Abre desde el mediodía · Sin reserva, acepta walk-ins`,tag:"Comida",f:[{"dot": "·", "text": "~1 hr aquí", "kind": "text"}, {"dot": "→", "text": "Regresar al Airbnb ~20:15  camina 6–10 min a Bedford Av/S 2 St  Bus B62 dirección Astoria  bajar en 8 St/Astoria Blvd (~41–50 min)  camina 1 min  Bus Q19 dirección Flushing  bajar en Astoria Blvd/94 St (~19–25 min)  camina 6–10 min al Airbnb", "kind": "next"}]},
+  {id:30,day:4,time:"08:30",title:`Subway hacia Upper East Side`,map:"",desc:`Camina 5 min a Astoria Blvd/94 St · Bus Q19 dirección Astoria · bajar en Hoyt Ave/31 St (~15 min) · camina 3 min a Astoria Blvd · Metro línea N dirección Coney Island · bajar en 5 Av/59 St (~15 min) · camina 4 min a Madison Av/E 60 St · Bus M3 dirección St Nicholas Ave · bajar en Madison Av/E 69 St (~5–10 min) · camina 2 min · Total ~45 min`,tag:"Bus Q19 + Línea N + Bus M3",f:[{"dot": "→", "text": "Salir a las 08:30  llegar ~09:15 a la zona Frick", "kind": "next"}]},
+  {id:31,day:4,time:"09:20",title:`Colección Frick`,map:"https://maps.google.com/?q=Frick+Collection+NYC",desc:`70th St &amp; 5th Ave · Abre 10:30 · Llegar antes para asegurar entrada · Mansión dorada con Rembrandt, Vermeer, El Greco · ~1.5 hrs de visita · Reservar`,tag:"Museo",f:[{"dot": "·", "text": "~2 hrs 40 min aquí (espera apertura 10:30 + visita ~1.5 hrs)", "kind": "text"}, {"dot": "→", "text": "Salir ~12:00  cruzar 5th Ave y caminar al sur", "kind": "next"}]},
+  {id:32,day:4,time:"12:00",title:`Paseo por la 5th Avenue`,map:"https://maps.google.com/?q=5th+Avenue+New+York",desc:`Entre 70th y 53rd St · Plaza Hotel, Apple Store, arquitectura Beaux-Arts · ~45 min caminando`,tag:"Paseo",f:[{"dot": "·", "text": "~45 min aquí caminando", "kind": "text"}, {"dot": "→", "text": "Llegar a Luke's ~12:50 caminando 5 min al sur", "kind": "next"}]},
+  {id:33,day:4,time:"12:50",title:`Luke's Lobster · Rockefeller Center`,map:"https://maps.google.com/?q=Luke%27s+Lobster+Rockefeller+Center+NYC",desc:`49th St &amp; 6th Ave · Lobster roll icónico · $30–50 · Ya estás en Midtown camino al MoMA`,tag:"Almuerzo",f:[{"dot": "·", "text": "~1 hr aquí", "kind": "text"}, {"dot": "→", "text": "Salir ~13:50  caminar 4 cuadras norte al MoMA", "kind": "next"}]},
+  {id:34,day:4,time:"13:54",title:`MoMA · Museum of Modern Art`,map:"https://maps.google.com/?q=MoMA+Museum+of+Modern+Art+NYC",desc:`11 W 53rd St · Plan 2.5–3 hrs · Warhol, Pollock, Picasso, Frida Kahlo · Reservar entrada`,tag:"Museo",f:[{"dot": "·", "text": "~3 hrs aquí", "kind": "text"}, {"dot": "→", "text": "Salir ~16:54  Bus M1 ~20 min al Rooftop", "kind": "next"}]},
+  {id:35,day:4,time:"17:14",title:`Vintage Green Rooftop · Cena y cócteles`,map:"https://maps.google.com/?q=Vintage+Green+Rooftop+NYC",desc:`4.9 ⭐ · $50–100 · Cierra medianoche · Llegas ~16:50 · Reservar mesa para las 17:00 · Perfecta noche de verano en NYC con vistas`,tag:"Cena con vistas",f:[{"dot": "·", "text": "~2 hrs aquí", "kind": "text"}, {"dot": "→", "text": "Salir ~19:14  camina 7–10 min a Grand Central–42 St  Metro línea 7 dirección Flushing  bajar en Junction Blvd (~23–30 min)  camina 2 min  Bus Q72 dirección East Elmhurst  bajar en 94 St/24 Av  camina 2–5 min al Airbnb", "kind": "next"}]},
+  {id:36,day:5,time:"08:00",title:`Salida del Airbnb`,map:"",desc:`Bus Q72 dirección Rego Park · bajar en Junction Blvd/Roosevelt Av (~13–20 min) · camina 2 min · Metro línea 7 dirección 34 St–Hudson Yards · bajar en Grand Central–42 St (~25–30 min) · camina 2 min · Metro línea 4 dirección Crown Hts/Utica Av · bajar en Fulton St (~12–20 min) · camina 3 min · Total ~55–70 min`,tag:"Bus Q72 + Línea 7 + Línea 4",f:[{"dot": "→", "text": "Salir a las 08:00  llegar ~09:00–09:10 a Downtown", "kind": "next"}]},
+  {id:37,day:5,time:"09:00",title:`Desayuno rápido · Downtown`,map:"",desc:`Grab-and-go cerca de Fulton St · Hay delis, Dunkin' y panaderías a pasos de la estación · Come mientras caminas al Memorial`,tag:"Desayuno",f:[{"dot": "·", "text": "~45 min  desayuna tranquilo, sin ir comiendo al Memorial", "kind": "text"}, {"dot": "→", "text": "Salir ~09:45  caminar 7–10 min al Memorial", "kind": "next"}]},
+  {id:38,day:5,time:"09:55",title:`National September 11 Memorial &amp; Museum`,map:"https://maps.google.com/?q=9/11+Memorial+Museum+NYC",desc:`Reservar entrada online ($33) · Plan 2–2.5 hrs · Experiencia muy emotiva — tómate el tiempo que necesites`,tag:"Memorial + Museo",f:[{"dot": "·", "text": "~2 hrs 30 min aquí", "kind": "text"}, {"dot": "→", "text": "Salir ~12:25  el Oculus está a 2 min a pie", "kind": "next"}]},
+  {id:39,day:5,time:"12:27",title:`Oculus Center · Westfield WTC`,map:"https://maps.google.com/?q=Oculus+Westfield+World+Trade+Center+NYC",desc:`Gratis · La estructura de Calatrava es una obra arquitectónica · Explora las tiendas y edificios del WTC · Sal a caminar por las calles cercanas y observa la arquitectura de Downtown`,tag:"Arquitectura  Gratis",f:[{"dot": "·", "text": "~30 min aquí", "kind": "text"}, {"dot": "→", "text": "Salir ~12:57  camina 5 min a Fulton St  Metro línea J dirección Jamaica Center  bajar en Delancey St–Essex St (~7–15 min)  camina 7–10 min a Katz's en E Houston St", "kind": "next"}]},
+  {id:40,day:5,time:"13:20",title:`Katz's Delicatessen · Comida`,map:"https://maps.google.com/?q=Katz%27s+Delicatessen+NYC",desc:`Lower East Side · El pastrami sandwich más icónico de NYC · $30–40 · A esta hora hay fila pero fluye · Siéntate y disfrútalo con calma`,tag:"Comida icónica",f:[{"dot": "·", "text": "~1 hr aquí (fila + comida)", "kind": "text"}, {"dot": "→", "text": "Salir ~14:20  Metro F + E a Chelsea Market (~25 min)", "kind": "next"}]},
+  {id:41,day:5,time:"14:45",title:`Chelsea Market · Paseo y postre`,map:"https://maps.google.com/?q=Chelsea+Market+NYC",desc:`Solo a curiosear — tiendas, arte, arquitectura industrial · Cómprate un postre o un café de alguno de los puestos · Sin presión de comer fuerte, ya comiste en Katz's`,tag:"Postre  Paseo",f:[{"dot": "·", "text": "~45 min aquí", "kind": "text"}, {"dot": "→", "text": "Salir ~15:30  subir las escaleras a la High Line", "kind": "next"}]},
+  {id:42,day:5,time:"15:30",title:`High Line · Paseo elevado`,map:"https://maps.google.com/?q=High+Line+NYC",desc:`2.4 km de parque elevado sobre antiguas vías del tren · Arte urbano, vistas al Hudson y Midtown · Gratis · A esta hora la luz de la tarde es buena para fotos`,tag:"Parque lineal  Gratis",f:[{"dot": "·", "text": "~1 hr aquí", "kind": "text"}, {"dot": "→", "text": "Salir ~16:30 desde la 34th St  regresar al Airbnb ~17:25", "kind": "next"}]},
+  {id:43,day:5,time:"17:25",title:`Regreso al Airbnb`,map:"",desc:`Uno de los días más cortos del viaje — mañana es el último día completo`,tag:"",f:[{"dot": "✓", "text": "Descanso merecido  mañana sale a las 08:45", "kind": "tip"}]},
+  {id:44,day:6,time:"08:45",title:`Salida del Airbnb hacia el norte de Manhattan`,map:"",desc:`Bus Q72 · bajar en Junction Blvd/Roosevelt Av (~12–20 min) · camina 2 min · Metro línea 7 dirección 34 St · bajar en 74 St/Broadway (~5–10 min) · camina 1 min · Metro línea E dirección World Trade Center · bajar en 7 Av (~12–20 min) · camina 1 min · Metro línea B dirección Bedford Park Blvd · bajar en 59 St–Columbus Circle (~3–5 min) · camina 2 min · Metro línea A dirección Inwood–207 St · bajar en Dyckman St (~22–30 min) · Total ~1 hr 15 min`,tag:"Q72 + Línea 7 + E + B + A",f:[{"dot": "→", "text": "Salir a las 08:45  llegar ~10:00 a The Cloisters", "kind": "next"}]},
+  {id:45,day:6,time:"10:00",title:`The Cloisters · Arte Medieval`,map:"https://maps.google.com/?q=The+Cloisters+NYC",desc:`Fort Tryon Park · Abre 10:00 · Arte medieval europeo del siglo XII · Jardines con vistas espectaculares al Hudson · Requiere ticket separado al MET ($30 sugerido)`,tag:"Museo",f:[{"dot": "·", "text": "~2 hrs 30 min aquí", "kind": "text"}, {"dot": "→", "text": "Salir ~12:30  bajar caminando por el parque o subway 1 estación a 181st St", "kind": "next"}]},
+  {id:46,day:6,time:"12:30",title:`Hard Rock Café · Hudson Heights`,map:"https://maps.google.com/?q=Hard+Rock+Cafe+Hudson+Heights+NYC",desc:`Vecindario del Alto Manhattan · Comida relajada antes de regresar al centro · Buenas opciones dominicanas, mediterráneas y cafés de barrio`,tag:"Almuerzo",f:[{"dot": "·", "text": "~1 hr 30 min aquí", "kind": "text"}, {"dot": "→", "text": "Salir ~14:00  subway línea A directo a Midtown (~35 min)", "kind": "next"}]},
+  {id:47,day:6,time:"14:35",title:`Biblioteca Pública de Nueva York`,map:"https://maps.google.com/?q=New+York+Public+Library+NYC",desc:`Entra a ver la Rose Main Reading Room — una de las salas más bellas del mundo · Cierra 20:00 · Gratis`,tag:"Patrimonio  Gratis",f:[{"dot": "·", "text": "~45 min aquí", "kind": "text"}, {"dot": "→", "text": "Salir ~15:20  caminar 2 min a Bryant Park", "kind": "next"}]},
+  {id:48,day:6,time:"15:20",title:`Bryant Park · Descanso`,map:"https://maps.google.com/?q=Bryant+Park+NYC",desc:`Siéntate en las sillas verdes · toma un café · observa la ciudad · el cierre perfecto para el último día en Manhattan`,tag:"Parque  Gratis",f:[{"dot": "·", "text": "~1 hr aquí", "kind": "text"}, {"dot": "→", "text": "Salir ~16:20  Metro F + Bus Q49 de regreso a Queens (~45 min)", "kind": "next"}]},
+  {id:49,day:6,time:"17:05",title:`Regreso al Airbnb · Descanso`,map:"",desc:`Última siesta del viaje antes de la cena de despedida · Dúchate, cambia ropa y ve tranquilo`,tag:"Descanso",f:[{"dot": "·", "text": "~1 hr 45 min de descanso", "kind": "text"}, {"dot": "→", "text": "Salir ~18:50  caminar 5–10 min al Buccaneer Diner", "kind": "next"}]},
+  {id:50,day:6,time:"19:00",title:`Cena de despedida · Buccaneer Diner`,map:"https://maps.google.com/?q=Buccaneer+Diner+NYC",desc:`Diner clásico americano para cerrar el viaje · Súper cómodo porque ya estás cerca del Airbnb · Sin carreras ni subway de regreso`,tag:"Cena de cierre",f:[{"dot": "·", "text": "~1 hr 30 min aquí", "kind": "text"}, {"dot": "→", "text": "Regresar al Airbnb ~20:30  camina 5–10 min  ya estás en tu vecindario  hacer maletas", "kind": "next"}, {"dot": "✓", "text": "Preparar todo esta noche  salida del Airbnb a las 04:30", "kind": "tip"}]},
+  {id:51,day:7,time:"04:20",title:`Salida del Airbnb hacia JFK`,map:"",desc:`Pide el Uber a las 04:00 · salir del Airbnb ~04:20 · Uber hasta Jackson Heights–Roosevelt Ave (~10 min) · Metro línea E dirección Jamaica Center · bajar en Sutphin Blvd–Archer Av–JFK Airport (~12–20 min) · camina 2–5 min · Jamaica AirTrain hasta Terminal 4 · Total ~45–50 min · Llegar al aeropuerto ~05:15`,tag:"Subway + AirTrain",f:[]},
+  {id:52,day:7,time:"08:01",title:`Vuelo JFK → MEX · AM 405 Aeromexico`,map:"",desc:`Sale 08:01 EDT · Llega 11:21 CST`,tag:"",f:[]},
+];
+
+const DAY_EVENTS = {};
+const TRASH_SVG  = '<svg width="13" height="13"><use href="#ic-trash"/></svg>';
+const X_SVG      = '<svg width="12" height="12"><use href="#ic-x"/></svg>';
+const PENCIL_SVG = '<svg width="11" height="11"><use href="#ic-pencil"/></svg>';
+EVENTS.forEach(e => { (DAY_EVENTS[e.day] = DAY_EVENTS[e.day]||[]).push(String(e.id)); });
+
+// ── Storage factory ──────────────────────────────────────────
+const store = key => ({
+  get: () => { try{ return JSON.parse(localStorage.getItem(key)||'{}'); }catch(e){return{};} },
+  set: obj => { try{ localStorage.setItem(key,JSON.stringify(obj)); }catch(_){} }
+});
+const S = {
+  done:    store('nyc2026_done'),
+  ratings: store('nyc2026_ratings'),
+  notes:   store('nyc2026_notes'),
+  skip:    store('nyc2026_skip'),
+  gastos:  store('nyc2026_gastos'),
+};
+
+
+// ── Render events from data ─────────────────────────────────
+function renderEvents() {
+  EVENTS.forEach(e => {
+    const section = document.querySelector('.day-section[data-day="'+e.day+'"]');
+    if (!section) return;
+    const mapLink = e.map
+      ? '<a class="map-link" href="'+e.map+'" target="_blank" data-stop><svg width="13" height="13"><use href="#ic-map"/></svg></a>'
+      : '';
+    const fHtml = e.f.length
+      ? '<div class="card-f">'+e.f.map(fi =>
+          '<div class="f-item"><span class="f-dot">'+fi.dot+'</span><span class="f-'+fi.kind+'">'+fi.text+'</span></div>'
+        ).join('')+'</div>'
+      : '';
+    const tagHtml = e.tag ? '<span class="card-tag">'+e.tag+'</span>' : '';
+
+    const html = '<div class="event" data-id="'+e.id+'" id="ev-'+e.id+'">'
+      +'<div class="ev-time-col"><div class="ev-dot"></div><span class="time-tag">'+e.time+'</span></div>'
+      +'<div class="ev-body">'
+      +'<div class="card">'
+      +'<div class="card-h">'+e.title+mapLink+'</div>'
+      +'<div class="ev-collapsible">'
+      +'<div class="card-b">'+e.desc+'</div>'
+      +tagHtml+fHtml
+      +'</div>'
+      +'</div>'
+      +'<div class="done-row">'
+      +'<div class="rating-btns">'
+      +'<button class="rating-btn" id="like-'+e.id+'" data-action="like" title="Me gustó"><svg width="12" height="12"><use href="#ic-like"/></svg></button>'
+      +'<button class="rating-btn" id="dislike-'+e.id+'" data-action="dislike" title="No me gustó"><svg width="12" height="12"><use href="#ic-dislike"/></svg></button>'
+      +'</div>'
+      +'<button class="skip-btn" id="skip-btn-'+e.id+'" data-action="skip" title="No realizada">'+X_SVG+'</button>'
+      +'<button class="gasto-btn" id="gasto-btn-'+e.id+'" data-action="gasto" title="Registrar gasto">$</button>'
+      +'<button class="note-btn" id="note-btn-'+e.id+'" data-action="note" title="Nota">'+PENCIL_SVG+'</button>'
+      +'<button class="note-del-btn" id="note-del-btn-'+e.id+'" data-action="note-del" title="Eliminar nota">'+TRASH_SVG+'</button>'
+      +'</div>'
+      +'</div>'
+      +'</div>';
+    section.insertAdjacentHTML('beforeend', html);
+  });
+}
+
+// ── Event delegation ─────────────────────────────────────────
+document.addEventListener('click', e => {
+  if (e.target.closest('[data-stop]')) { e.stopPropagation(); return; }
+  const btn = e.target.closest('[data-action]');
+  if (btn) {
+    e.stopPropagation();
+    const id = btn.closest('[data-id]')?.dataset.id;
+    if (!id) return;
+    const action = btn.dataset.action;
+    if      (action==='done')    toggleDone(id);
+    else if (action==='skip')    toggleSkip(id);
+    else if (action==='gasto')   openGasto(id);
+    else if (action==='note')    toggleNote(id);
+    else if (action==='note-del') deleteNoteById(id);
+    else if (action==='like')    setRating(id,'like');
+    else if (action==='dislike') setRating(id,'dislike');
+    return;
+  }
+  const ev = e.target.closest('.event[data-id]');
+  if (ev) toggleDone(ev.dataset.id);
+});
+
+
+// --- Constantes globales ---
+const TZ_CDMX = 'America/Mexico_City';
+const LOCALE_MX = 'es-MX';
+
+const TOTAL = 11;
+let current = 0;
+const track = document.getElementById('track');
+const labels = ["Portada","D1","D2","D3","D4","D5","D6","D7","D8","Extra","Resumen"];
+
+function goTo(n) {
+    if (n < 0 || n >= TOTAL) return;
+    current = n;
+    track.style.transform = `translateX(-${n * 100}vw)`;
+    document.querySelectorAll('.slide').forEach((s,i) => { s.style.visibility = i===n ? 'visible' : 'hidden'; });
+    _syncNav(n);
+    if(labels[n]==='Resumen') buildSummary();
+}
+function _syncNav(n) {
+    document.querySelectorAll('.dot').forEach((d,i) => d.classList.toggle('active', i===n));
+    document.getElementById('nav-prev').classList.toggle('disabled', n===0);
+    document.getElementById('nav-next').classList.toggle('disabled', n===TOTAL-1);
+    document.getElementById('nav-label').textContent = labels[n]||'';
+    const inner = document.querySelector('#slide-'+n+' .slide-inner');
+    if(inner) inner.scrollTop = 0;
+}
+
+// Long-press arrows
+function setupArrow(id, dir) {
+    const btn = document.getElementById(id);
+    let interval = null, timeout = null;
+    function start() { goTo(current+dir); timeout = setTimeout(() => { interval = setInterval(() => goTo(current+dir), 200); }, 200); }
+    function stop() { clearTimeout(timeout); clearInterval(interval); timeout=null; interval=null; }
+    btn.addEventListener('mousedown', start); btn.addEventListener('mouseup', stop); btn.addEventListener('mouseleave', stop);
+    btn.addEventListener('touchstart', e => { e.preventDefault(); start(); }, {passive:false});
+    btn.addEventListener('touchend', stop); btn.addEventListener('touchcancel', stop);
+}
+setupArrow('nav-prev', -1);
+setupArrow('nav-next', +1);
+
+// Swipe
+const wrapper = document.querySelector('.slider-wrapper');
+let startX=0, startY=0, isDragging=false;
+wrapper.addEventListener('touchstart', e => { startX=e.touches[0].clientX; startY=e.touches[0].clientY; isDragging=true; }, {passive:true});
+wrapper.addEventListener('touchmove', e => {
+    if(!isDragging) return;
+    const dx=e.touches[0].clientX-startX, dy=e.touches[0].clientY-startY;
+    if(Math.abs(dx)>Math.abs(dy) && Math.abs(dx)>2) {
+        isDragging=false; e.preventDefault();
+        if(dx<0) goTo(current+1); else goTo(current-1);
+    } else if(Math.abs(dy)>Math.abs(dx) && Math.abs(dy)>2) { isDragging=false; }
+}, {passive:false});
+wrapper.addEventListener('touchend', () => { isDragging=false; }, {passive:true});
+
+
+
+
+function updateDayUI(dayIdx, silent=false) {
+    const events = DAY_EVENTS[String(dayIdx)];
+    const done = S.done.get();
+    const doneCount = events.filter(id => done[id]).length;
+    const total = events.length;
+    const skipped = S.skip.get();
+    const doneOrSkipped = events.filter(id => done[id] || skipped[id]).length;
+    const allDone = doneOrSkipped === total;
+
+    const label = document.querySelector(`[data-day="${dayIdx}"] .day-label`);
+    const bar = document.querySelector(`[data-day="${dayIdx}"] .day-silver-bar`);
+    const check = document.getElementById('day-check-' + dayIdx);
+    const progress = document.getElementById('day-progress-' + dayIdx);
+    const dayNum = document.getElementById('day-num-' + dayIdx);
+
+    const wasDone = bar && bar.classList.contains('day-done');
+    bar?.classList.toggle('day-done', allDone);
+    if (allDone && !wasDone && !silent) { playCelebration(); launchConfetti(); }
+    label?.classList.toggle('day-label-done', allDone);
+    check?.classList.toggle('visible', allDone);
+    dayNum?.classList.toggle('day-num-done', allDone);
+    if (progress) {
+        progress.textContent = `${doneCount} / ${total} actividades`;
+        progress.classList.toggle('all-done', allDone);
+    }
+
+    // Update cover progress
+    updateCoverProgress();
+}
+
+function updateCoverProgress() {
+    const done = S.done.get();
+    const skipped = S.skip.get();
+    let completedDays = 0;
+    for (let d=0; d<8; d++) {
+        const events = DAY_EVENTS[String(d)];
+        if (events.every(id => done[id] || skipped[id])) completedDays++;
+    }
+    const bar = document.getElementById('cover-bar');
+    const text = document.getElementById('cover-text');
+    if (bar) bar.style.width = (completedDays/8*100) + '%';
+    if (text) text.textContent = `${completedDays} de 8 días completados`;
+}
+
+
+
+function launchConfetti() {
+    const canvas = document.createElement('canvas');
+    canvas.style.cssText = 'position:fixed;top:0;left:0;width:100%;height:100%;pointer-events:none;z-index:9999;';
+    document.body.appendChild(canvas);
+    const ctx = canvas.getContext('2d');
+    canvas.width = window.innerWidth;
+    canvas.height = window.innerHeight;
+    const colors = ['#f0c94a','#fcf6ba','#5cc470','#ffffff','#b38728','#7de889','#ffd700','#a8ff78'];
+    const TOTAL_FRAMES = 300; // ~5s at 60fps
+    const PARTICLE_COUNT = 160;
+    function makeParticle() {
+        return {
+            x: Math.random() * canvas.width,
+            y: -10 - Math.random() * canvas.height,
+            r: 5 + Math.random() * 6,
+            color: colors[Math.floor(Math.random()*colors.length)],
+            vx: (Math.random()-0.5)*4,
+            vy: 2.5 + Math.random()*3.5,
+            rot: Math.random()*360,
+            rspeed: (Math.random()-0.5)*10,
+            shape: Math.random()>0.5?'rect':'circle'
+        };
+    }
+    const particles = Array.from({length: PARTICLE_COUNT}, makeParticle);
+    let frame = 0;
+    function draw() {
+        ctx.clearRect(0,0,canvas.width,canvas.height);
+        // Fade out in last 60 frames
+        const alpha = frame < TOTAL_FRAMES - 60 ? 1 : Math.max(0, 1 - (frame - (TOTAL_FRAMES-60)) / 60);
+        particles.forEach(p => {
+            p.x += p.vx; p.y += p.vy; p.rot += p.rspeed;
+            // Reset particle to top when it exits bottom — continuous rain
+            if (p.y > canvas.height + 20) {
+                p.x = Math.random() * canvas.width;
+                p.y = -10;
+                p.vx = (Math.random()-0.5)*4;
+                p.vy = 2.5 + Math.random()*3.5;
+            }
+            ctx.save();
+            ctx.translate(p.x, p.y);
+            ctx.rotate(p.rot * Math.PI/180);
+            ctx.fillStyle = p.color;
+            ctx.globalAlpha = alpha;
+            if (p.shape === 'rect') ctx.fillRect(-p.r/2, -p.r/2, p.r, p.r*1.8);
+            else { ctx.beginPath(); ctx.arc(0,0,p.r/2,0,Math.PI*2); ctx.fill(); }
+            ctx.restore();
+        });
+        frame++;
+        if (frame < TOTAL_FRAMES) requestAnimationFrame(draw);
+        else canvas.remove();
+    }
+    draw();
+}
+
+function playCelebration() {
+    try {
+        const ctx = new (window.AudioContext || window.webkitAudioContext)();
+        const notes = [523, 659, 784, 1047]; // C5, E5, G5, C6
+        notes.forEach((freq, i) => {
+            const osc = ctx.createOscillator();
+            const gain = ctx.createGain();
+            osc.connect(gain);
+            gain.connect(ctx.destination);
+            osc.type = 'sine';
+            osc.frequency.setValueAtTime(freq, ctx.currentTime + i * 0.12);
+            gain.gain.setValueAtTime(0, ctx.currentTime + i * 0.12);
+            gain.gain.linearRampToValueAtTime(0.3, ctx.currentTime + i * 0.12 + 0.02);
+            gain.gain.exponentialRampToValueAtTime(0.001, ctx.currentTime + i * 0.12 + 0.35);
+            osc.start(ctx.currentTime + i * 0.12);
+            osc.stop(ctx.currentTime + i * 0.12 + 0.35);
+        });
+    } catch(e) {}
+}
+
+
+
+function setRating(id, val) {
+    const ratings = S.ratings.get();
+    const likeBtn = document.getElementById('like-'+id);
+    const dislikeBtn = document.getElementById('dislike-'+id);
+    if (ratings[id] === val) {
+        // Toggle off
+        delete ratings[id];
+        likeBtn?.classList.remove('liked');
+        dislikeBtn?.classList.remove('disliked');
+    } else {
+        ratings[id] = val;
+        likeBtn?.classList.toggle('liked', val==='like');
+        dislikeBtn?.classList.toggle('disliked', val==='dislike');
+        if (val==='like') { dislikeBtn?.classList.remove('disliked'); }
+        else { likeBtn?.classList.remove('liked'); }
+    }
+    S.ratings.set(ratings);
+}
+
+
+
+
+
+let _currentNoteId = null;
+
+
+
+function deleteNoteById(id) {
+    const notes = S.notes.get();
+    delete notes[id];
+    S.notes.set(notes);
+    document.getElementById('note-btn-'+id)?.classList.remove('has-note');
+    document.getElementById('note-del-btn-'+id)?.classList.remove('visible');
+    if (typeof buildSummary === 'function') buildSummary();
+}
+function deleteNote() {
+    if (_currentNoteId === null) return;
+    const notes = S.notes.get();
+    delete notes[_currentNoteId];
+    S.notes.set(notes);
+    const btn = document.getElementById('note-btn-' + _currentNoteId);
+    btn?.classList.remove('has-note');
+    if (typeof buildSummary === 'function') buildSummary();
+    closeNoteModal();
+}
+
+function toggleNote(id) {
+    _currentNoteId = id;
+    const notes = S.notes.get();
+    const inp = document.getElementById('note-modal-input');
+    if (inp) inp.value = notes[id] || '';
+    const overlay = document.getElementById('note-modal-overlay');
+    if (overlay) overlay.classList.add('open');
+    setTimeout(() => { if(inp) inp.focus(); }, 80);
+}
+
+function closeNoteModal() {
+    _currentNoteId = null;
+    const overlay = document.getElementById('note-modal-overlay');
+    if (overlay) overlay.classList.remove('open');
+}
+
+function saveNoteModal() {
+    if (_currentNoteId === null) return;
+    const inp = document.getElementById('note-modal-input');
+    const val = inp ? inp.value.trim() : '';
+    const notes = S.notes.get();
+    const btn = document.getElementById('note-btn-' + _currentNoteId);
+    if (val) {
+        notes[_currentNoteId] = inp.value;
+        btn?.classList.add('has-note');
+        document.getElementById('note-del-btn-'+_currentNoteId)?.classList.add('visible');
+    } else {
+        delete notes[_currentNoteId];
+        btn?.classList.remove('has-note');
+        document.getElementById('note-del-btn-'+_currentNoteId)?.classList.remove('visible');
+    }
+    S.notes.set(notes);
+    closeNoteModal();
+    if (document.getElementById("slide-10") && typeof buildSummary === "function") buildSummary();
+}
+
+
+const DAY_NAMES_S = ["D\u00eda 1 \u00b7 Llegada y Queens", "D\u00eda 2 \u00b7 MET \u00b7 Midtown", "D\u00eda 3 \u00b7 Central Park \u00b7 Fuegos", "D\u00eda 4 \u00b7 Brooklyn \u00b7 DUMBO", "D\u00eda 5 \u00b7 Frick \u00b7 MoMA", "D\u00eda 6 \u00b7 Downtown \u00b7 9/11", "D\u00eda 7 \u00b7 Cloisters \u00b7 NYPL", "D\u00eda 8 \u00b7 Regreso"];
+
+
+
+function toggleSummaryNote(noteId, btn) {
+    const body = document.getElementById(noteId);
+    if (!body) return;
+    body.classList.toggle('open');
+    btn.classList.toggle('open');
+}
+
+
+function formatGastoTag(gasto) {
+    if (!gasto) return '';
+    if (typeof gasto === 'object') {
+        const amt = gasto.currency === 'MXN'
+            ? '$' + parseFloat(gasto.original).toFixed(2) + ' MXN'
+            : '$' + parseFloat(gasto.usd).toFixed(2) + ' USD';
+        return '<span class="summary-gasto-tag">' + amt + '</span>';
+    }
+    return '<span class="summary-gasto-tag">$' + parseFloat(gasto).toFixed(2) + ' USD</span>';
+}
+
+function formatGastoUpdate(gasto) {
+    if (!gasto || typeof gasto !== 'object' || !gasto.lastUpdate) return '';
+    const rate = gasto.rate ? ' · $1 USD = $' + parseFloat(gasto.rate).toFixed(2) + ' MXN' : '';
+    return '<div style="font-size:8px;color:rgba(255,255,255,0.32);margin-top:4px;letter-spacing:.02em;">act. ' + gasto.lastUpdate + rate + '</div>';
+}
+
+
+function goToActivity(slideNum, evId) {
+    goTo(slideNum);
+    setTimeout(() => {
+        const el = document.getElementById(evId);
+        if (!el) return;
+        el.scrollIntoView({ behavior: 'smooth', block: 'center' });
+
+    }, 320);
+}
+
+const SECONDARY_EV = new Set([1, 2, 3, 4, 8, 9, 12, 16, 19, 22, 25, 28, 30, 36, 37, 43, 44, 49, 51]);
+function buildSummary() {
+    const ratings = S.ratings.get();
+    const notes = S.notes.get();
+    const done = S.done.get();
+    const gastos = S.gastos.get();
+    let hasContent = false;
+    let out = '';
+    for (let d=0; d<8; d++) {
+        const evIds = DAY_EVENTS[String(d)]||[];
+        let dayItems = '';
+        evIds.forEach(id => {
+            const rating = ratings[id], note = notes[id], isDone = done[id], gasto = gastos[id];
+            if (!rating && !note && !isDone && !gasto) return;
+            if (SECONDARY_EV.has(parseInt(id)) && !gasto && !note) return;
+            hasContent = true;
+            let cls = rating==='like' ? 's-liked' : rating==='dislike' ? 's-disliked' : isDone && !rating ? 's-done' : 's-noted';
+            const _likeSvg = `<span style="display:inline-flex;align-items:center;justify-content:center;width:18px;height:18px"><svg width="14" height="14"><use href="#ic-like"/></svg></span>`;
+            const _dislikeSvg = `<span style="display:inline-flex;align-items:center;justify-content:center;width:18px;height:18px"><svg width="14" height="14"><use href="#ic-dislike"/></svg></span>`;
+            const _doneSvg = `<span style="display:inline-flex;align-items:center;justify-content:center;width:18px;height:18px"><svg width="14" height="14"><use href="#ic-check"/></svg></span>`;
+            const _noteSvg = `<span style="display:inline-flex;align-items:center;justify-content:center;width:18px;height:18px"><svg width="14" height="14"><use href="#ic-pencil"/></svg></span>`;
+            let iconParts = [];
+            if (rating==='like') iconParts.push(_likeSvg);
+            if (rating==='dislike') iconParts.push(_dislikeSvg);
+            if (isDone) iconParts.push(_doneSvg);
+            if (!rating && !isDone) iconParts.push(_noteSvg);
+            let icon = `<span style="display:inline-flex;align-items:center;gap:2px;">${iconParts.join('')}</span>`;
+            const title = (EVENTS[+id]?.title||'').replace(/<[^>]*>/g,'');
+            const noteId = 'snote-'+id;
+            dayItems += `<div class="summary-item ${cls}" ${note?`onclick="toggleSummaryNote('${noteId}',this.querySelector('.summary-chevron-btn'))"`:''}>
+              <div class="summary-item-row">
+                <div class="summary-item-icon">${icon}</div>
+                <div style="flex:1;min-width:0;"><div style="display:flex;align-items:center;flex-wrap:wrap;gap:6px;cursor:pointer;" onclick="event.stopPropagation();goToActivity(${d+1}, 'ev-${id}')"><span class="summary-item-name" style="margin:0;padding:0;">${title}</span>${gasto ? formatGastoTag(gasto) : ""}</div>${gasto ? formatGastoUpdate(gasto) : ""}</div>
+                <div style="display:flex;align-items:center;gap:6px;flex-shrink:0;">
+                  ${note
+                    ? `<button class="summary-note-btn summary-chevron-btn" onclick="event.stopPropagation();toggleSummaryNote('${noteId}',this)" title="Ver nota"><span class="summary-note-chevron"><svg width="10" height="10"><use href="#ic-chevron-r"/></svg></span></button>`
+                    : `<button class="summary-note-btn" onclick="event.stopPropagation();toggleNote('${id}')" title="Añadir nota">${PENCIL_SVG}</button>`
+                  }
+                </div>
+              </div>
+              ${note ? `<div class="summary-note-body" id="${noteId}">
+                <div style="display:flex;align-items:center;justify-content:space-between;gap:10px;">
+                  <div style="flex:1;font-size:11.5px;color:rgba(255,255,255,0.55);line-height:1.6;font-style:italic;word-break:break-word;">"${note}"</div>
+                  <div style="display:flex;align-items:center;gap:6px;flex-shrink:0;">
+                    <button class="summary-note-btn" onclick="event.stopPropagation();deleteNoteById('${id}')" title="Eliminar nota" style="color:#e05555;border-color:rgba(224,85,85,0.35);">${TRASH_SVG}</button>
+                    <button class="summary-note-btn summary-note-edit-btn" onclick="event.stopPropagation();toggleNote('${id}')" title="Editar nota">${PENCIL_SVG}</button>
+                  </div>
+                </div>
+              </div>` : ''}
+            </div>`;
+        });
+        if (dayItems) out += `<div class="summary-day"><div class="summary-day-title">${DAY_NAMES_S[d]}</div>${dayItems}</div>`;
+    }
+    const c = document.getElementById('summary-content');
+    // Calc total
+    let totalUSD = 0, totalMXN = 0;
+    Object.values(gastos).forEach(v => {
+        if (typeof v === 'object') {
+            if (v.currency === 'MXN') {
+                totalMXN += parseFloat(v.original)||0;
+            } else {
+                totalUSD += parseFloat(v.usd)||0;
+                totalMXN += (parseFloat(v.usd)||0) * (parseFloat(v.rate)||USD_MXN);
+            }
+        } else {
+            totalUSD += parseFloat(v)||0;
+            totalMXN += (parseFloat(v)||0) * USD_MXN;
+        }
+    });
+    const hasTotal = totalUSD > 0 || totalMXN > 0;
+    const usdLine = totalUSD > 0 ? `<div class="summary-total-val">$${totalUSD.toFixed(2)} USD</div>` : '';
+    const mxnLine = `<div class="summary-total-mxn">$${totalMXN.toFixed(2)} MXN</div>`;
+    const totalRow = hasTotal ? `<div class="summary-total-row">
+        <span class="summary-total-label">Total gastado</span>
+        <div>${usdLine}${mxnLine}</div>
+    </div>` : '';
+    if (c) c.innerHTML = hasContent ? out + totalRow : '<div class="summary-empty">Completa actividades y añade notas o reacciones para ver tu resumen aquí.</div>' + totalRow;
+}
+
+
+
+// ── Restore all state ───────────────────────────────────────
+function restoreAll() {
+  const done    = S.done.get();
+  const skipped = S.skip.get();
+  Object.keys(done).forEach(id => {
+    document.getElementById('ev-'+id)?.classList.add('completed');
+  });
+  Object.entries(S.ratings.get()).forEach(([id,val]) => {
+    if (val==='like')    document.getElementById('like-'+id)?.classList.add('liked');
+    if (val==='dislike') document.getElementById('dislike-'+id)?.classList.add('disliked');
+  });
+  Object.entries(S.notes.get()).forEach(([id,val]) => {
+    if (val?.trim()) {
+      document.getElementById('note-btn-'+id)?.classList.add('has-note');
+      document.getElementById('note-del-btn-'+id)?.classList.add('visible');
+    }
+  });
+  Object.keys(skipped).forEach(id => {
+    document.getElementById('ev-'+id)?.classList.add('skipped');
+    document.getElementById('skip-btn-'+id)?.classList.add('skipped');
+    const doneBtn = document.getElementById('btn-'+id);
+    if (doneBtn) { doneBtn.classList.add('blocked'); doneBtn.disabled = true; }
+  });
+  Object.keys(done).forEach(id => {
+    const skipBtn = document.getElementById('skip-btn-'+id);
+    if (skipBtn) { skipBtn.classList.add('blocked'); skipBtn.disabled = true; }
+  });
+  Object.keys(S.gastos.get()).forEach(id => {
+    document.getElementById('gasto-btn-'+id)?.classList.add('has-gasto');
+  });
+}
+
+function toggleSkip(id) {
+    const ev = document.getElementById('ev-'+id);
+    const btn = document.getElementById('skip-btn-'+id);
+    const doneBtn = document.getElementById('btn-'+id);
+    if (!ev) return;
+    // If completed → skipping: both states are collapsed, just swap classes, no animation needed
+    if (ev.classList.contains('completed')) {
+        ev.classList.remove('completed');
+        ev.classList.add('skipped');
+        const skipBtn2 = document.getElementById('skip-btn-'+id);
+        if (skipBtn2) { skipBtn2.classList.add('skipped'); skipBtn2.classList.remove('blocked'); }
+        const done = S.done.get();
+        delete done[id];
+        S.done.set(done);
+        const skipped2 = S.skip.get();
+        skipped2[id] = true;
+        S.skip.set(skipped2);
+        if (navigator.vibrate) navigator.vibrate(20);
+        for (const [dayIdx, events] of Object.entries(DAY_EVENTS)) {
+            if (events.includes(String(id))) { updateDayUI(dayIdx); break; }
+        }
+        return; // done — no need to fall through
+    }
+    const skipped = S.skip.get();
+    if (ev.classList.contains('skipped')) {
+        ev.classList.remove('skipped');
+        if (btn) btn.classList.remove('skipped');
+        if (doneBtn) { doneBtn.classList.remove('blocked'); doneBtn.disabled = false; }
+        delete skipped[id];
+        expandEvent(id);
+    } else {
+        ev.classList.add('skipped');
+        if (btn) btn.classList.add('skipped');
+        if (doneBtn) { doneBtn.classList.add('blocked'); doneBtn.disabled = true; }
+        skipped[id] = true;
+        if (navigator.vibrate) navigator.vibrate(20);
+        collapseEvent(id);
+    }
+    S.skip.set(skipped);
+    // Update day completion
+    for (const [dayIdx, events] of Object.entries(DAY_EVENTS)) {
+        if (events.includes(String(id))) { updateDayUI(dayIdx); break; }
+    }
+}
+
+
+
+// ── CLIMA EN VIVO (Open-Meteo · sin API key) ──
+const WMO = {
+    0:  ['☀️','Despejado'],
+    1:  ['🌤','Mayormente despejado'],
+    2:  ['⛅','Parcialmente nublado'],
+    3:  ['☁️','Nublado'],
+    45: ['🌫','Niebla'],
+    48: ['🌫','Niebla con escarcha'],
+    51: ['🌦','Llovizna ligera'],
+    53: ['🌦','Llovizna'],
+    55: ['🌧','Llovizna intensa'],
+    61: ['🌧','Lluvia ligera'],
+    63: ['🌧','Lluvia moderada'],
+    65: ['🌧','Lluvia intensa'],
+    80: ['🌦','Chubascos ligeros'],
+    81: ['🌧','Chubascos'],
+    82: ['⛈','Chubascos fuertes'],
+    95: ['⛈','Tormenta'],
+    96: ['⛈','Tormenta con granizo'],
+    99: ['⛈','Tormenta severa'],
+};
+
+function wmoIcon(code) {
+    const c = WMO[code] || WMO[Math.floor(code/10)*10] || ['🌡',''];
+    return c;
+}
+
+async function fetchWeather() {
+    try {
+        const url = 'https://api.open-meteo.com/v1/forecast?latitude=40.7128&longitude=-74.006' +
+            '&daily=weathercode,temperature_2m_max,temperature_2m_min,precipitation_probability_max' +
+            '&timezone=America%2FNew_York&start_date=2026-07-02&end_date=2026-07-09';
+        const r = await fetch(url);
+        if (!r.ok) return;
+        const data = await r.json();
+        const days = data.daily;
+        if (!days || !days.time || days.time.length === 0) return;
+
+        // Update cover + each day slide
+        let liveCount = 0;
+        days.time.forEach((date, i) => {
+            const code  = days.weathercode[i];
+            const tmax  = Math.round(days.temperature_2m_max[i]);
+            const tmin  = Math.round(days.temperature_2m_min[i]);
+            const rain  = days.precipitation_probability_max[i];
+            const [icon, desc] = wmoIcon(code);
+            const tempStr = `${tmax}°C / ${tmin}°C`;
+            const rainStr = rain > 20 ? ` · 💧 ${rain}%` : '';
+            const liveText = `${icon} ${tempStr} · ${desc}${rainStr}`;
+
+            // Update day slide weather badge
+            const badge = document.getElementById('wx-' + i);
+            if (badge) {
+                const iconEl = badge.querySelector('.clima-icon');
+                const tempEl = badge.querySelector('.clima-temp');
+                const descEl = badge.querySelector('.clima-desc');
+                if (iconEl) iconEl.textContent = icon;
+                if (tempEl) {
+                    tempEl.innerHTML = `<span class="wx-live-dot" title="Pronóstico en vivo"></span>${tempStr}`;
+                    tempEl.style.color = 'rgba(232,248,236,0.9)';
+                }
+                if (descEl) descEl.textContent = desc + rainStr;
+                liveCount++;
+            }
+        });
+
+        // Update cover summary
+        updateCoverWeather(days);
+        if (liveCount > 0) {
+            const liveNote = document.getElementById('wx-cover-live');
+            if (liveNote) liveNote.style.display = 'inline-flex';
+        }
+    } catch(e) {
+        // Silently fall back to static data
+    }
+}
+
+function updateCoverWeather(days) {
+    const el = document.getElementById('wx-cover-summary');
+    if (!el || !days || !days.time) return;
+    let html = '';
+    days.time.forEach((date, i) => {
+        const code = days.weathercode[i];
+        const tmax = Math.round(days.temperature_2m_max[i]);
+        const [icon] = wmoIcon(code);
+        const d = new Date(date);
+        const label = d.toLocaleDateString(LOCALE_MX, {weekday:'short', day:'numeric', month:'short'});
+        html += `<div class="wx-cover-row"><span class="wx-cover-label">${label}</span><span class="wx-cover-val">${icon} ${tmax}°C</span></div>`;
+    });
+    el.innerHTML = html;
+    el.style.display = 'block';
+}
+
+
+function showStaticCoverWeather() {
+    const el = document.getElementById('wx-cover-summary');
+    if (!el) return;
+    const rows = [
+        ['Jue 2 Jul','☀️ 29°C'],['Vie 3 Jul','☀️ 30°C'],
+        ['Sáb 4 Jul','🌤 31°C'],['Dom 5 Jul','⛅ 30°C'],
+        ['Lun 6 Jul','☀️ 29°C'],['Mar 7 Jul','🌦 30°C'],
+        ['Mié 8 Jul','⛅ 28°C'],['Jue 9 Jul','🌙 26°C'],
+    ];
+    el.innerHTML = rows.map(([label,val]) =>
+        `<div class="wx-cover-row"><span class="wx-cover-label">${label}</span><span class="wx-cover-val">${val}</span></div>`
+    ).join('');
+}
+
+
+
+let _currentGastoId = null;
+let _gastoCurrency = 'USD';
+let USD_MXN = 20.5;
+
+
+function toggleGastoCurrency() {
+    _gastoCurrency = _gastoCurrency === 'USD' ? 'MXN' : 'USD';
+    const btn = document.getElementById('gasto-cur-toggle');
+    if (btn) btn.textContent = _gastoCurrency;
+}
+
+function setGastoCurrency(cur) {
+    _gastoCurrency = cur;
+    const btn = document.getElementById('gasto-cur-toggle');
+    if (btn) { btn.textContent = 'USD'; btn.classList.remove('mxn-active'); }
+}
+
+
+function deleteGasto() {
+    if (_currentGastoId === null) return;
+    const gastos = S.gastos.get();
+    const btn = document.getElementById('gasto-btn-' + _currentGastoId);
+    delete gastos[_currentGastoId];
+    S.gastos.set(gastos);
+    btn?.classList.remove('has-gasto');
+    if (typeof buildSummary === 'function') buildSummary();
+    closeGasto();
+}
+
+function openGasto(id) {
+    _currentGastoId = id;
+    const gastos = S.gastos.get();
+    const inp = document.getElementById('gasto-input');
+    const g = gastos[id];
+    setGastoCurrency('USD'); // default, may be overridden below
+    if (inp) {
+        if (!g) {
+            inp.value = '';
+        } else if (typeof g === 'object') {
+            setGastoCurrency(g.currency || 'USD');
+            inp.value = parseFloat(g.original || g.usd).toFixed(2);
+        } else {
+            inp.value = parseFloat(g).toFixed(2);
+        }
+    }
+    // Always update subtitle with current live rate
+    updateExchangeUI();
+    // Show trash only when editing existing gasto
+    const trashBtn = document.getElementById('gasto-trash-btn');
+    if (trashBtn) trashBtn.style.display = g ? 'flex' : 'none';
+    const overlay = document.getElementById('gasto-modal-overlay');
+    if (overlay) overlay.classList.add('open');
+    setTimeout(() => { if(inp) inp.focus(); }, 80);
+}
+
+function closeGasto() {
+    _currentGastoId = null;
+    const overlay = document.getElementById('gasto-modal-overlay');
+    if (overlay) overlay.classList.remove('open');
+}
+
+function saveGasto() {
+    if (_currentGastoId === null) return;
+    const inp = document.getElementById('gasto-input');
+    let val = inp ? parseFloat(inp.value) : 0;
+    let usdVal = val;
+    if (_gastoCurrency === 'MXN' && val > 0) usdVal = val / USD_MXN;
+    const gastos = S.gastos.get();
+    const btn = document.getElementById('gasto-btn-' + _currentGastoId);
+    if (usdVal > 0) {
+        // Preserve original rate if already registered — only freeze on first entry
+        const existing = gastos[_currentGastoId];
+        const existingRate = (existing && typeof existing === 'object') ? existing.rate : USD_MXN;
+        const existingUpdate = (existing && typeof existing === 'object') ? existing.lastUpdate : (window._exchangeLastUpdate || null);
+        gastos[_currentGastoId] = { usd: usdVal, rate: existingRate, original: val, currency: _gastoCurrency, lastUpdate: existingUpdate || window._exchangeLastUpdate || null };
+        btn?.classList.add('has-gasto');
+    } else {
+        delete gastos[_currentGastoId];
+        btn?.classList.remove('has-gasto');
+    }
+    S.gastos.set(gastos);
+    closeGasto();
+    if (typeof buildSummary === 'function') buildSummary();
+}
+
+
+
+async function fetchExchangeRate() {
+    try {
+        const r = await fetch('https://v6.exchangerate-api.com/v6/8a5fea5290379f13102bed9f/latest/USD');
+        if (!r.ok) throw new Error('HTTP ' + r.status);
+        const data = await r.json();
+        const mxnRate = data && data.conversion_rates && data.conversion_rates.MXN;
+        if (mxnRate) {
+            USD_MXN = mxnRate;
+            // Store next update time for cover
+            if (data.time_next_update_utc) {
+                const dn = new Date(data.time_next_update_utc);
+                window._exchangeNextUpdate = dn.toLocaleString(LOCALE_MX, {
+                    weekday:'long', day:'2-digit', month:'long',
+                    hour:'2-digit', minute:'2-digit',
+                    timeZone:TZ_CDMX, hour12:true
+                });
+            }
+            // Store last update time
+            if (data.time_last_update_utc) {
+                const d = new Date(data.time_last_update_utc);
+                window._exchangeLastUpdate = d.toLocaleString(LOCALE_MX, {
+                    day:'2-digit', month:'short', hour:'2-digit', minute:'2-digit',
+                    timeZone:TZ_CDMX, hour12:true
+                }) + ' CDMX';
+            }
+            updateExchangeUI();
+        } else {
+            showExchangeError('No se encontró el valor USD/MXN');
+        }
+    } catch(e) {
+        showExchangeError('Sin conexión · tipo de cambio no disponible');
+    }
+}
+
+function showExchangeError(msg) {
+    const sub = document.getElementById('gasto-modal-subtitle');
+    if (sub) sub.innerHTML = `Cuánto gastaste aquí <span style="color:#e05555;font-size:9px;">⚠ ${msg}</span>`;
+}
+
+function updateExchangeUI() {
+    // Update cover next-update label
+    const nextEl = document.getElementById('wx-next-update');
+    if (nextEl && window._exchangeNextUpdate) {
+        const lastUpd = window._exchangeLastUpdate || '';
+        if (lastUpd) {
+            nextEl.innerHTML = `<span style="color:rgba(255,255,255,0.4);font-size:8px;letter-spacing:.08em;">ÚLTIMA ACT. DEL DÓLAR</span><br><span style="color:rgba(255,255,255,0.7);">${lastUpd}</span>`;
+            nextEl.style.display = 'block';
+        }
+    }
+    const sub = document.getElementById('gasto-modal-subtitle');
+    if (sub) sub.innerHTML = `Cuánto gastaste aquí <span style="color:rgba(201,168,76,0.6);font-size:9px;">· $1 USD = $${USD_MXN.toFixed(2)} MXN</span>`;
+    // Refresh summary if open
+    if (typeof buildSummary === 'function') {
+        const s10 = document.getElementById('slide-10');
+        if (s10 && s10.querySelector('#summary-content')) buildSummary();
+    }
+}
+
+
+// ── Collapsible helper ───────────────────────────────────────
+function collapseEvent(id) {
+  const ev = document.getElementById('ev-'+id);
+  if (!ev) return;
+  const col = ev.querySelector('.ev-collapsible');
+  if (!col) return;
+  // Cancel any pending expand cleanup handler — prevents height:'' firing after collapse
+  if (col._expandHandler) {
+    col.removeEventListener('transitionend', col._expandHandler);
+    col._expandHandler = null;
+  }
+  col.style.transition = 'none';
+  col.style.height     = '';          // release so scrollHeight is accurate
+  col.style.transform  = 'scaleY(1)';
+  col.style.opacity    = '1';
+  const fullH = col.scrollHeight;
+  col.style.height = fullH + 'px';
+  col.offsetHeight;
+  col.style.transition = 'height .28s cubic-bezier(.4,0,.2,1), transform .28s cubic-bezier(.4,0,.2,1), opacity .22s cubic-bezier(.4,0,.2,1)';
+  col.style.height    = '0';
+  col.style.transform = 'scaleY(0)';
+  col.style.opacity   = '0';
+}
+
+function expandEvent(id) {
+  const ev = document.getElementById('ev-'+id);
+  if (!ev) return;
+  const col = ev.querySelector('.ev-collapsible');
+  if (!col) return;
+  // Cancel any previous cleanup handler
+  if (col._expandHandler) {
+    col.removeEventListener('transitionend', col._expandHandler);
+    col._expandHandler = null;
+  }
+  col.style.transition = 'none';
+  col.style.height    = '0';
+  col.style.transform = 'scaleY(0)';
+  col.style.opacity   = '0';
+  col.offsetHeight;
+  const fullH = col.scrollHeight + 'px';
+  col.style.transition = 'height .28s cubic-bezier(.4,0,.2,1), transform .28s cubic-bezier(.4,0,.2,1), opacity .22s cubic-bezier(.4,0,.2,1)';
+  col.style.height    = fullH;
+  col.style.transform = 'scaleY(1)';
+  col.style.opacity   = '1';
+  col._expandHandler = function handler(e) {
+    if (e.propertyName !== 'height') return;
+    col.style.transition = '';
+    col.style.height     = '';
+    col._expandHandler = null;
+    col.removeEventListener('transitionend', handler);
+  };
+  col.addEventListener('transitionend', col._expandHandler);
+}
+
+function toggleDone(id) {
+    const ev = document.getElementById('ev-'+id);
+    const skipBtn = document.getElementById('skip-btn-'+id);
+    if (!ev) return;
+    // If skipped → completing: both states are collapsed, just swap classes, no animation needed
+    if (ev.classList.contains('skipped')) {
+        ev.classList.remove('skipped');
+        ev.classList.add('completed');
+        const skipBtn2 = document.getElementById('skip-btn-'+id);
+        if (skipBtn2) { skipBtn2.classList.remove('skipped'); }
+        const skipped = S.skip.get();
+        delete skipped[id];
+        S.skip.set(skipped);
+        const done2 = S.done.get();
+        done2[id] = true;
+        S.done.set(done2);
+        if (navigator.vibrate) navigator.vibrate(30);
+        for (const [dayIdx, events] of Object.entries(DAY_EVENTS)) {
+            if (events.includes(String(id))) { updateDayUI(dayIdx); break; }
+        }
+        return; // done — no need to fall through
+    }
+    const done = S.done.get();
+    if (ev.classList.contains('completed')) {
+        ev.classList.remove('completed');
+        delete done[id];
+        if (skipBtn) { skipBtn.classList.remove('blocked'); skipBtn.disabled = false; }
+        expandEvent(id);
+    } else {
+        ev.classList.add('completed');
+        done[id] = true;
+        if (skipBtn) { skipBtn.classList.add('blocked'); } // keep clickable for override
+        if (navigator.vibrate) navigator.vibrate(30);
+        collapseEvent(id);
+    }
+    S.done.set(done);
+    for (const [dayIdx, events] of Object.entries(DAY_EVENTS)) {
+        if (events.includes(String(id))) { updateDayUI(dayIdx); break; }
+    }
+}
+
+
+document.addEventListener('DOMContentLoaded', () => {
+    renderEvents();
+    document.getElementById('nav-dots').innerHTML = labels.map((_,i) => '<div class="dot" id="dot-'+i+'" onclick="goTo('+i+')"></div>').join('');
+    restoreAll();
+    for (let d=0; d<8; d++) updateDayUI(d, true);
+    showStaticCoverWeather();
+    fetchWeather();
+    fetchExchangeRate();
+
+    // Countdown — días, horas, minutos, segundos hasta 2 Jul 2026 06:55 CST
+    (function() {
+        const TARGET = new Date('2026-07-02T06:55:00-06:00');
+        function update() {
+            const now  = new Date();
+            const diff = TARGET - now;
+            const wrap = document.getElementById('countdown-wrap');
+            if (!wrap) return;
+            if (diff <= 0) {
+                wrap.style.display = 'none';
+                clearInterval(_cdTimer);
+                return;
+            }
+            const totalSecs = Math.floor(diff / 1000);
+            const days  = Math.floor(totalSecs / 86400);
+            const hours = Math.floor((totalSecs % 86400) / 3600);
+            const mins  = Math.floor((totalSecs % 3600)  / 60);
+            const secs  = totalSecs % 60;
+            const pad = n => String(n).padStart(2,'0');
+            const set = (id, val) => { const el=document.getElementById(id); if(el) el.textContent=val; };
+            set('cd-days',  days);
+            set('cd-hours', pad(hours));
+            set('cd-mins',  pad(mins));
+            set('cd-secs',  pad(secs));
+        }
+        update();
+        const _cdTimer = setInterval(update, 1000);
+    })();
+
+    track.style.transform = 'translateX(0)';
+    document.querySelectorAll('.slide').forEach((s,i)=>{ s.style.visibility=i===0?'visible':'hidden'; });
+    _syncNav(0);
+});</script>
+
+<div class="note-modal-overlay" id="note-modal-overlay" onclick="closeNoteModal()">
+  <div class="note-modal" onclick="event.stopPropagation()">
+    <div class="note-modal-title">Mi nota</div>
+    <textarea class="note-modal-input" id="note-modal-input" placeholder="Escribe tu opinión sobre este lugar..."></textarea>
+    <div class="note-modal-actions">
+      <button class="note-modal-cancel" onclick="closeNoteModal()">Cancelar</button>
+      <button class="note-modal-save" onclick="saveNoteModal()">Listo</button>
+    </div>
+  </div>
+</div>
+
+<div class="gasto-modal-overlay" id="gasto-modal-overlay" onclick="closeGasto()">
+  <div class="gasto-modal" onclick="event.stopPropagation()">
+    <div class="gasto-modal-title">Registrar gasto</div>
+    <div class="gasto-modal-subtitle" id="gasto-modal-subtitle">Cuánto gastaste aquí</div>
+    <div class="gasto-input-wrap">
+        <span class="gasto-currency" id="gasto-symbol">$</span>
+        <input class="gasto-input" id="gasto-input" type="number" inputmode="decimal" placeholder="0.00" min="0" step="0.01">
+        <button class="gasto-cur-inline" id="gasto-cur-toggle" onclick="event.stopPropagation();toggleGastoCurrency()">USD</button>
+    </div>
+    <div class="gasto-modal-actions">
+      <button class="gasto-modal-cancel" onclick="closeGasto()">Cancelar</button>
+      <button class="gasto-modal-save" onclick="saveGasto()">Listo</button><button class="gasto-trash-btn" id="gasto-trash-btn" onclick="deleteGasto()" style="display:none;" title="Borrar gasto"><svg width="13" height="13"><use href="#ic-trash"/></svg></button>
+    </div>
+  </div>
+</div>
+</body>
+</html>
